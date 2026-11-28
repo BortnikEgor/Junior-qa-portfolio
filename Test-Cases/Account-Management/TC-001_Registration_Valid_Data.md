@@ -1,56 +1,130 @@
-<div align="center">
-🧪 TC-001
-Registration with Valid Data
-<img src="https://img.shields.io/badge/MODULE-ACCOUNT%20MANAGEMENT-blue?style=for-the-badge"> <img src="https://img.shields.io/badge/PRIORITY-HIGH-red?style=for-the-badge"> <img src="https://img.shields.io/badge/TYPE-FUNCTIONAL-orange?style=for-the-badge">
 
-Functional Testing | User Registration Verification
+
+<div align="center">
+
+<h1>🧪 TEST CASE TC-001</h1>
+<h2>REGISTRATION WITH VALID DATA</h2>
+<p><strong>Регистрация с корректными данными</strong></p>
+
+<img src="https://img.shields.io/badge/Project-Automation_Exercise-blue">
+<img src="https://img.shields.io/badge/Module-Account_Management-blue">
+<img src="https://img.shields.io/badge/Priority-High-red">
+<img src="https://img.shields.io/badge/Type-Functional-green">
+<img src="https://img.shields.io/badge/Status-NOT_EXECUTED-lightgrey">
+
+<p>Functional Testing | User Registration Verification</p>
+<p>Функциональное тестирование | Проверка регистрации пользователя</p>
 
 </div>
 
 <hr>
 
-<h2>📌 01. Test Case Overview</h2>
+<h2>📌 01. Test Case Overview — Общая информация о тест-кейсе</h2>
 
-<table> <tr><td width="30%"><b>Test Case ID</b></td><td>TC-001</td></tr> <tr><td><b>Title</b></td><td>Registration with Valid Data</td></tr> <tr><td><b>Module</b></td><td>Account Management / Registration</td></tr> <tr><td><b>Priority</b></td><td>High</td></tr> <tr><td><b>Test Type</b></td><td>Functional Testing / Positive</td></tr> <tr><td><b>Test Level</b></td><td>UI Testing</td></tr> <tr><td><b>Test Status</b></td><td>Not Executed</td></tr> </table>
+<table>
+<tr><th align="left" width="35%">Parameter — Параметр</th><th align="left">Value — Значение</th></tr>
+<tr><td><b>Test Case ID — ID тест-кейса</b></td><td>TC-001</td></tr>
+<tr><td><b>Title — Название</b></td><td>Registration with Valid Data — Регистрация с корректными данными</td></tr>
+<tr><td><b>Module — Модуль</b></td><td>Account Management / Registration — Управление учётной записью / Регистрация</td></tr>
+<tr><td><b>Priority — Приоритет</b></td><td>High — Высокий</td></tr>
+<tr><td><b>Test Type — Тип тестирования</b></td><td>Functional Testing / Positive Testing — Функциональное тестирование / Позитивное тестирование</td></tr>
+<tr><td><b>Test Level — Уровень тестирования</b></td><td>UI Testing — Тестирование пользовательского интерфейса</td></tr>
+<tr><td><b>Test Status — Статус тест-кейса</b></td><td>Not Executed — Не выполнен</td></tr>
+<tr><td><b>Test Application — Тестируемое приложение</b></td><td>Automation Exercise</td></tr>
+</table>
 
-<h2>💻 02. Test Environment</h2>
+<h2>💻 02. Test Environment — Тестовое окружение</h2>
 
-<table> <tr><td width="30%"><b>Browser</b></td><td>Google Chrome</td></tr> <tr><td><b>Operating System</b></td><td>macOS</td></tr> <tr><td><b>Application</b></td><td>Automation Exercise</td></tr> <tr><td><b>URL</b></td><td>https://automationexercise.com/</td></tr> <tr><td><b>Test Environment</b></td><td>Public Demo Application</td></tr> </table>
+<table>
+<tr><th align="left" width="35%">Parameter — Параметр</th><th align="left">Value — Значение</th></tr>
+<tr><td><b>Operating System — Операционная система</b></td><td>macOS</td></tr>
+<tr><td><b>Browser — Браузер</b></td><td>Google Chrome</td></tr>
+<tr><td><b>Application — Приложение</b></td><td>Automation Exercise</td></tr>
+<tr><td><b>Environment — Окружение</b></td><td>Public Demo Application — Публичное демонстрационное приложение</td></tr>
+<tr><td><b>URL — Адрес приложения</b></td><td>https://automationexercise.com/</td></tr>
+</table>
 
-<h2>🔐 03. Preconditions</h2>
-1. The application is available.
-2. The user is not logged in.
-3. A unique email address is available for registration.
-<h2>📦 04. Test Data</h2>
+<h2>🔐 03. Preconditions — Предусловия</h2>
 
-<table> <tr> <th align="left" width="35%">Parameter</th> <th align="left">Test Data</th> </tr> <tr><td><b>Name</b></td><td>Egor Test</td></tr> <tr><td><b>Email</b></td><td>Unique test email</td></tr> <tr><td><b>Password</b></td><td>Valid test password</td></tr> <tr><td><b>First Name</b></td><td>Egor</td></tr> <tr><td><b>Last Name</b></td><td>Test</td></tr> <tr><td><b>Address</b></td><td>Test Street</td></tr> <tr><td><b>Country</b></td><td>Available country</td></tr> <tr><td><b>State</b></td><td>California</td></tr> <tr><td><b>City</b></td><td>Los Angeles</td></tr> <tr><td><b>ZIP Code</b></td><td>90001</td></tr> <tr><td><b>Mobile Number</b></td><td>Valid test number</td></tr> </table>
+Приложение Automation Exercise доступно.
 
-<h2>⚙️ 05. Test Steps</h2>
+Пользователь не авторизован в приложении.
 
-<table> <tr><th width="8%">Step</th><th>Action</th><th>Expected Result</th></tr> <tr><td align="center">1</td><td>Open the application.</td><td>The homepage loads successfully.</td></tr> <tr><td align="center">2</td><td>Click Signup / Login.</td><td>The authentication page is displayed.</td></tr> <tr><td align="center">3</td><td>Enter a name and unique email in New User Signup.</td><td>The input fields accept the entered data.</td></tr> <tr><td align="center">4</td><td>Click Signup.</td><td>The account information form is displayed.</td></tr> <tr><td align="center">5</td><td>Fill in the required registration fields.</td><td>The entered data is accepted.</td></tr> <tr><td align="center">6</td><td>Click Create Account.</td><td>The application processes the registration.</td></tr> <tr><td align="center">7</td><td>Check the confirmation page.</td><td>The account creation confirmation is displayed.</td></tr> </table>
+Доступен уникальный адрес электронной почты, который ранее не использовался для регистрации.
 
-<h2>📊 06. Expected Result</h2>
+<h2>📦 04. Test Data — Тестовые данные</h2>
 
-The application successfully creates a new user account and displays the account creation confirmation.
+<table>
+<tr><th align="left" width="35%">Parameter — Параметр</th><th align="left">Test Data — Тестовые данные</th></tr>
+<tr><td><b>Name — Имя пользователя</b></td><td>Egor Test</td></tr>
+<tr><td><b>Email — Электронная почта</b></td><td>Unique test email — Уникальный тестовый адрес электронной почты</td></tr>
+<tr><td><b>Password — Пароль</b></td><td>Valid test password — Корректный тестовый пароль</td></tr>
+<tr><td><b>First Name — Имя</b></td><td>Egor</td></tr>
+<tr><td><b>Last Name — Фамилия</b></td><td>Test</td></tr>
+<tr><td><b>Address — Адрес</b></td><td>Test Street</td></tr>
+<tr><td><b>Country — Страна</b></td><td>Available country — Доступная страна из списка</td></tr>
+<tr><td><b>State — Штат</b></td><td>California</td></tr>
+<tr><td><b>City — Город</b></td><td>Los Angeles</td></tr>
+<tr><td><b>ZIP Code — Почтовый индекс</b></td><td>90001</td></tr>
+<tr><td><b>Mobile Number — Номер мобильного телефона</b></td><td>Valid test number — Корректный тестовый номер</td></tr>
+</table>
 
-<h2>🔍 07. Actual Result</h2>
+<h2>⚙️ 05. Test Steps — Шаги тестирования</h2>
 
-Not executed.
+<table>
+<tr><th align="center" width="8%">Step — Шаг</th><th align="left">Action — Действие</th><th align="left">Expected Result — Ожидаемый результат</th></tr>
+<tr><td align="center">1</td><td>Open the application.<br>Открыть приложение.</td><td>The homepage loads successfully.<br>Главная страница успешно загружается.</td></tr>
+<tr><td align="center">2</td><td>Click Signup / Login.<br>Нажать Signup / Login (Регистрация / Вход).</td><td>The authentication page is displayed.<br>Отображается страница авторизации и регистрации.</td></tr>
+<tr><td align="center">3</td><td>Enter a name and unique email in New User Signup.<br>Ввести имя и уникальный адрес электронной почты в блок New User Signup (Регистрация нового пользователя).</td><td>The input fields accept the entered data.<br>Поля ввода принимают введённые данные.</td></tr>
+<tr><td align="center">4</td><td>Click Signup.<br>Нажать Signup (Зарегистрироваться).</td><td>The account information form is displayed.<br>Отображается форма с информацией об учётной записи.</td></tr>
+<tr><td align="center">5</td><td>Fill in the required registration fields.<br>Заполнить обязательные поля регистрационной формы.</td><td>The entered data is accepted.<br>Введённые данные принимаются системой.</td></tr>
+<tr><td align="center">6</td><td>Click Create Account.<br>Нажать Create Account (Создать учётную запись).</td><td>The application processes the registration.<br>Приложение обрабатывает запрос на регистрацию.</td></tr>
+<tr><td align="center">7</td><td>Check the confirmation page.<br>Проверить страницу подтверждения.</td><td>The account creation confirmation is displayed.<br>Отображается подтверждение успешного создания учётной записи.</td></tr>
+</table>
 
-<h2>📋 08. Test Status</h2>
+<h2>📊 06. Expected Result — Ожидаемый результат</h2>
 
-<img src="https://img.shields.io/badge/STATUS-NOT%20EXECUTED-lightgrey?style=for-the-badge">
+Приложение успешно создаёт новую учётную запись пользователя на основании введённых корректных данных.
 
-<h2>📎 09. Attachments</h2>
+После завершения регистрации отображается страница с подтверждением создания учётной записи.
 
-Not available — test case has not been executed.
+<h2>🔍 07. Actual Result — Фактический результат</h2>
+
+Not Executed — Проверка не выполнялась.
+
+Фактический результат отсутствует, поскольку выполнение тест-кейса ещё не проводилось.
+
+<h2>📋 08. Test Execution Status — Статус выполнения тест-кейса</h2>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/TEST_STATUS-NOT_EXECUTED-lightgrey">
+
+<h3>NOT EXECUTED — НЕ ВЫПОЛНЕН</h3>
+
+</div>
+
+<table>
+<tr><th align="left" width="55%">Metric — Показатель</th><th align="left">Count — Количество</th></tr>
+<tr><td><b>Total Steps — Всего шагов</b></td><td>7</td></tr>
+<tr><td><b>Passed — Пройдено</b></td><td>0</td></tr>
+<tr><td><b>Failed — Не пройдено</b></td><td>0</td></tr>
+<tr><td><b>Blocked — Заблокировано</b></td><td>0</td></tr>
+<tr><td><b>Not Executed — Не выполнено</b></td><td>7</td></tr>
+</table>
+
+<h2>📎 09. Attachments — Вложения</h2>
+
+Not available — Вложения отсутствуют.
+
+Тест-кейс ещё не выполнялся, поэтому скриншоты и другие подтверждающие материалы отсутствуют.
 
 <hr>
 
 <div align="center">
 
-Junior QA Engineer Portfolio
-
-Manual Testing | Account Management | Test Cases
+<p><strong>QA ENGINEER PORTFOLIO</strong></p>
+<p>Manual Testing | Account Management | Test Cases</p>
 
 </div>
+
