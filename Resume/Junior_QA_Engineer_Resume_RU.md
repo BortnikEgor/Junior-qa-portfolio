@@ -1,23 +1,31 @@
-<div align="center">
+ <div align="center">
 
-# ЕГОР БОРТНИК
+<h1>👨‍💻 ЕГОР БОРТНИК</h1>
+<h2>JUNIOR QA ENGINEER | MANUAL QA</h2>
+<p><strong>Тирасполь, Молдова</strong></p>
 
-### JUNIOR QA ENGINEER | MANUAL QA
+<p>
+<a href="mailto:bortnik10000@mail.ru">Email</a> ·
+<a href="https://github.com/BortnikEgor/Junior-qa-portfolio">GitHub Portfolio</a>
+</p>
 
-**Тирасполь, Молдова**
-
-[Email](mailto:bortnik10000@mail.ru) ·
-[GitHub Portfolio](https://github.com/BortnikEgor/Junior-qa-portfolio)
+<img src="https://img.shields.io/badge/Position-Junior_QA_Engineer-blue">
+<img src="https://img.shields.io/badge/Specialization-Manual_QA-green">
+<img src="https://img.shields.io/badge/API-Postman-orange">
+<img src="https://img.shields.io/badge/SQL-Database_Testing-blue">
+<img src="https://img.shields.io/badge/Portfolio-GitHub-black">
 
 </div>
 
----
+<hr>
+
+<h2>1. PROFESSIONAL PROFILE — ПРОФЕССИОНАЛЬНЫЙ ПРОФИЛЬ</h2>
 
 <table>
 <tr>
 <td width="100%" align="center">
 
-**ПРОФЕССИОНАЛЬНЫЙ ПРОФИЛЬ**
+<strong>JUNIOR QA ENGINEER | MANUAL TESTING</strong>
 
 Начинающий специалист в области тестирования программного обеспечения с практическими знаниями ручного тестирования веб-приложений.
 
@@ -25,119 +33,127 @@
 </tr>
 </table>
 
-## О СЕБЕ
+<h2>2. ABOUT ME — О СЕБЕ</h2>
 
-Более 13 лет работаю в банковской сфере на должности **старшего инспектора экономической безопасности**.
+Более 13 лет работаю в банковской сфере на должности <strong>старшего инспектора экономической безопасности</strong>.
 
 Имею опыт работы с информацией, анализа документов, выявления несоответствий и соблюдения установленных процедур.
 
 В настоящее время развиваюсь в направлении Manual QA, выполняю практические задания и формирую профессиональное портфолио.
 
----
+<hr>
 
-## ТЕХНИЧЕСКИЕ НАВЫКИ
+<h2>3. TECHNICAL SKILLS — ТЕХНИЧЕСКИЕ НАВЫКИ</h2>
 
 <table>
-<thead>
 <tr>
-<th align="left" width="25%">Направление</th>
-<th align="left">Навыки и технологии</th>
+<th align="left">Direction — Направление</th>
+<th align="left">Skills and Technologies — Навыки и технологии</th>
 </tr>
-</thead>
-<tbody>
 <tr>
-<td><strong>Тестирование</strong></td>
+<td><strong>Testing — Тестирование</strong></td>
 <td>Manual Testing, Functional Testing, Regression Testing</td>
 </tr>
 <tr>
-<td><strong>Тест-дизайн</strong></td>
+<td><strong>Test Design — Тест-дизайн</strong></td>
 <td>Test Cases, Checklists, Bug Reports, BVA, Equivalence Partitioning</td>
 </tr>
 <tr>
-<td><strong>API</strong></td>
+<td><strong>API Testing — API-тестирование</strong></td>
 <td>REST API, HTTP Methods, Postman</td>
 </tr>
 <tr>
-<td><strong>Документация API</strong></td>
+<td><strong>API Documentation — Документация API</strong></td>
 <td>Swagger UI, OpenAPI</td>
 </tr>
 <tr>
-<td><strong>Базы данных</strong></td>
+<td><strong>Databases — Базы данных</strong></td>
 <td>SQL, SELECT, WHERE, JOIN, GROUP BY, HAVING, Subqueries</td>
 </tr>
 <tr>
-<td><strong>Инструменты</strong></td>
+<td><strong>Tools — Инструменты</strong></td>
 <td>Chrome DevTools, Charles Proxy, Jira</td>
 </tr>
 <tr>
-<td><strong>Контроль версий</strong></td>
+<td><strong>Version Control — Контроль версий</strong></td>
 <td>Git, GitHub</td>
 </tr>
-</tbody>
 </table>
 
----
+<hr>
 
-## ПРАКТИЧЕСКИЕ ПРОЕКТЫ
+<h2>4. PRACTICAL PROJECTS — ПРАКТИЧЕСКИЕ ПРОЕКТЫ</h2>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 01. Функциональное тестирование
+<h3>01. FUNCTIONAL TESTING</h3>
+<strong>Функциональное тестирование</strong>
 
-- Подготовка тест-кейсов и чек-листов.
-- Позитивное, негативное и граничное тестирование.
-- Проверка регистрации и авторизации.
-- Тестирование функциональности интернет-магазина.
+<ul>
+<li>Подготовка тест-кейсов и чек-листов.</li>
+<li>Позитивное, негативное и граничное тестирование.</li>
+<li>Проверка регистрации и авторизации.</li>
+<li>Тестирование функциональности интернет-магазина.</li>
+</ul>
 
 </td>
 <td width="50%" valign="top">
 
-### 02. API-тестирование
+<h3>02. API TESTING</h3>
+<strong>Тестирование API</strong>
 
-- Проверка REST API с помощью Postman.
-- Работа с GET, POST, PUT, PATCH и DELETE.
-- Проверка HTTP-статусов.
-- Анализ параметров запросов и ответов сервера.
+<ul>
+<li>Проверка REST API с помощью Postman.</li>
+<li>Работа с GET, POST, PUT, PATCH и DELETE.</li>
+<li>Проверка HTTP-статусов.</li>
+<li>Анализ запросов и ответов сервера.</li>
+</ul>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 03. Тестирование баз данных
+<h3>03. DATABASE TESTING</h3>
+<strong>Тестирование баз данных</strong>
 
-- Написание SQL-запросов.
-- Проверка данных с использованием JOIN и подзапросов.
-- Сопоставление данных между интерфейсом, API и базой данных.
+<ul>
+<li>Написание SQL-запросов.</li>
+<li>Проверка данных с использованием JOIN и подзапросов.</li>
+<li>Сопоставление данных между UI, API и базой данных.</li>
+</ul>
 
 </td>
 <td width="50%" valign="top">
 
-### 04. Интеграционное тестирование
+<h3>04. INTEGRATION TESTING</h3>
+<strong>Интеграционное тестирование</strong>
 
-- Проверка взаимодействия UI, API и базы данных.
-- Анализ полного пользовательского сценария.
-- Поиск причин несоответствий между компонентами системы.
+<ul>
+<li>Проверка взаимодействия UI, API и базы данных.</li>
+<li>Анализ полного пользовательского сценария.</li>
+<li>Поиск причин несоответствий между компонентами системы.</li>
+</ul>
 
 </td>
 </tr>
 </table>
 
----
+<hr>
 
-## ОПЫТ РАБОТЫ
+<h2>5. WORK EXPERIENCE — ОПЫТ РАБОТЫ</h2>
 
 <table>
 <tr>
 <td width="100%">
 
-### Старший инспектор экономической безопасности
+<h3>Старший инспектор экономической безопасности</h3>
 
-**Банковская сфера**
+<strong>Банковская сфера</strong>
 
-`06.06.2013 — настоящее время`
+<p><code>06.06.2013 — настоящее время</code></p>
 
 Более 13 лет профессионального опыта.
 
@@ -145,55 +161,67 @@
 </tr>
 </table>
 
----
+<hr>
 
-## ОБРАЗОВАНИЕ
-
-**Тираспольский юридический институт**
-
-Специальность: Юриспруденция
-
-Год окончания: 2012
-
----
-
-## ЯЗЫКИ
+<h2>6. EDUCATION — ОБРАЗОВАНИЕ</h2>
 
 <table>
 <tr>
-<td width="50%">
+<td width="100%">
 
-**Русский**
+<h3>Тираспольский юридический институт</h3>
 
-Родной язык
+<strong>Специальность:</strong> Юриспруденция
 
-</td>
-<td width="50%">
+<strong>Год окончания:</strong> 2012
 
-**Английский**
-
-Начальный уровень, продолжаю изучение.
+<strong>Место обучения:</strong> Тирасполь, Молдова
 
 </td>
 </tr>
 </table>
 
----
+<hr>
 
-## ДОПОЛНИТЕЛЬНАЯ ИНФОРМАЦИЯ
+<h2>7. LANGUAGES — ЯЗЫКИ</h2>
 
-- Практическое изучение Manual QA.
-- Развитие навыков тестирования веб-приложений и API.
-- Создание и развитие QA-портфолио на GitHub.
+<table>
+<tr>
+<th align="left">Language — Язык</th>
+<th align="left">Level — Уровень</th>
+</tr>
+<tr>
+<td><strong>Русский</strong></td>
+<td>Родной язык</td>
+</tr>
+<tr>
+<td><strong>Английский</strong></td>
+<td>Начальный уровень, продолжаю изучение</td>
+</tr>
+</table>
 
----
+<hr>
+
+<h2>8. ADDITIONAL INFORMATION — ДОПОЛНИТЕЛЬНАЯ ИНФОРМАЦИЯ</h2>
+
+<ul>
+<li>Практическое изучение Manual QA.</li>
+<li>Развитие навыков тестирования веб-приложений и API.</li>
+<li>Создание и развитие QA-портфолио на GitHub.</li>
+</ul>
+
+<hr>
 
 <div align="center">
 
-### QA ENGINEER PORTFOLIO
+<h2>QA ENGINEER PORTFOLIO</h2>
 
-[Открыть GitHub-портфолио](https://github.com/BortnikEgor/Junior-qa-portfolio)
+<p>
+<a href="https://github.com/BortnikEgor/Junior-qa-portfolio">
+<strong>ОТКРЫТЬ GITHUB-ПОРТФОЛИО</strong>
+</a>
+</p>
 
-**Егор Бортник · 2026**
+<p><strong>Егор Бортник · 2026</strong></p>
 
 </div>
