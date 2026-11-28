@@ -70,7 +70,6 @@
     <tr><td><code>COUNT / SUM / AVG</code></td><td>Агрегатные вычисления</td></tr>
     <tr><td><code>GROUP BY / HAVING</code></td><td>Группировка и фильтрация групп</td></tr>
     <tr><td><code>INNER JOIN / LEFT JOIN</code></td><td>Объединение связанных таблиц</td></tr>
-    <tr><td><code>Subqueries</code></td><td>Вложенные SQL-запросы</td></tr>
     <tr><td><code>INSERT / UPDATE / DELETE</code></td><td>Добавление, изменение и удаление данных</td></tr>
     <tr><td><code>QA Scenarios</code></td><td>Практические проверки данных</td></tr>
   </tbody>
