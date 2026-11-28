@@ -56,7 +56,7 @@
 </tr>
 <tr>
 <td><strong>Test Design — Тест-дизайн</strong></td>
-<td>Test Cases, Checklists, Bug Reports, BVA, Equivalence Partitioning</td>
+<td>Test Cases, Checklists, Bug Reports, BVA, Equivalence Partitioning, Decision Table, State Transition, Pairwise, Error Guessing</td>
 </tr>
 <tr>
 <td><strong>API Testing — API-тестирование</strong></td>
