@@ -404,40 +404,7 @@ WHERE orders.id IS NULL;</code></pre>
 
 <!-- ================================================== -->
 
-<h2 align="center">🟦 06. SUBQUERIES — ПОДЗАПРОСЫ</h2>
-
-<p align="center">
-  <strong>Вложенные SQL-запросы</strong><br>
-  Подзапрос — запрос, который выполняется внутри другого SQL-запроса.
-</p>
-
-<h3>FIND ORDERS ABOVE AVERAGE — ЗАКАЗЫ ВЫШЕ СРЕДНЕЙ СУММЫ</h3>
-
-<pre><code class="language-sql">SELECT *
-FROM orders
-WHERE total_amount > (
-    SELECT AVG(total_amount)
-    FROM orders
-);</code></pre>
-
-<h3>FIND USERS WHO HAVE ORDERS — ПОЛЬЗОВАТЕЛИ С ЗАКАЗАМИ</h3>
-
-<pre><code class="language-sql">SELECT *
-FROM users
-WHERE id IN (
-    SELECT user_id
-    FROM orders
-);</code></pre>
-
-<hr>
-
-<!-- ================================================== -->
-
-<!-- 07. DATA MODIFICATION -->
-
-<!-- ================================================== -->
-
-<h2 align="center">🟦 07. DATA MODIFICATION</h2>
+<h2 align="center">🟦 06. DATA MODIFICATION</h2>
 
 <p align="center">
   <strong>Изменение данных</strong><br>
