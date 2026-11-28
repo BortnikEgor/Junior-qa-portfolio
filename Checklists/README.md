@@ -1,28 +1,22 @@
-
-
-<div align="center">
+ <div align="center">
 
 <h1>🧪 CHECKLIST LIBRARY</h1>
 <h2>БИБЛИОТЕКА ЧЕК-ЛИСТОВ</h2>
+<p><strong>Manual Testing | Ручное тестирование · Functional Testing | Функциональное тестирование · QA Documentation | QA-документация</strong></p>
 
-Manual Testing | Ручное тестирование · Functional Testing | Функциональное тестирование · QA Documentation | QA-документация
+<img src="https://img.shields.io/badge/Project-QA_Portfolio-blue">
+<img src="https://img.shields.io/badge/Type-Checklists-green">
+<img src="https://img.shields.io/badge/Total-8_Checklists-orange">
+<img src="https://img.shields.io/badge/Status-NOT_EXECUTED-lightgrey">
 
-<img src="https://img.shields.io/badge/PROJECT-QA%20PORTFOLIO-blue?style=for-the-badge">
-<img src="https://img.shields.io/badge/TYPE-CHECKLISTS-green?style=for-the-badge">
-<img src="https://img.shields.io/badge/TOTAL-8%20CHECKLISTS-orange?style=for-the-badge">
-<img src="https://img.shields.io/badge/STATUS-NOT%20EXECUTED-lightgrey?style=for-the-badge">
-
-A structured collection of manual testing checklists for web applications.
-
-Структурированная коллекция чек-листов для ручного тестирования веб-приложений.
+<p>A structured collection of manual testing checklists for web applications.</p>
+<p>Структурированная коллекция чек-листов для ручного тестирования веб-приложений.</p>
 
 </div>
 
 <hr>
 
 <h2>📌 01. About This Section — О разделе</h2>
-
-This section contains a collection of 8 manual testing checklists covering two major areas of web application testing:
 
 В этом разделе представлена коллекция из 8 чек-листов для ручного тестирования, охватывающих две основные области тестирования веб-приложений:
 
@@ -38,8 +32,6 @@ Product catalog, product search, product details and checkout process.
 
 Каталог товаров, поиск товаров, подробная информация о товарах и процесс оформления заказа.
 
-Each checklist provides a structured set of verification points designed to support systematic functional testing and identify potential defects.
-
 Каждый чек-лист содержит структурированный набор проверок, предназначенных для систематического функционального тестирования и выявления потенциальных дефектов.
 
 <h2>🎯 02. Testing Objectives — Цели тестирования</h2>
@@ -49,18 +41,12 @@ Each checklist provides a structured set of verification points designed to supp
 <td width="50%" align="center">
 <h3>🔐 Account Management</h3>
 <h3>Управление учётной записью</h3>
-User registration, login, password recovery, logout and session management.
-
-Регистрация пользователя, вход в систему, восстановление пароля, выход из системы и управление сессиями.
-
+Регистрация пользователя, вход в систему, восстановление пароля, выход из системы и управление пользовательскими сессиями.
 </td>
 <td width="50%" align="center">
 <h3>🛒 E-commerce</h3>
 <h3>Электронная коммерция</h3>
-Product browsing, search, product details and checkout process.
-
 Просмотр каталога товаров, поиск, просмотр информации о товарах и оформление заказа.
-
 </td>
 </tr>
 </table>
@@ -168,46 +154,42 @@ Product browsing, search, product details and checkout process.
 <th align="left">Description — Описание</th>
 </tr>
 <tr>
-<td><img src="https://img.shields.io/badge/PASSED-brightgreen?style=flat-square"><br>Пройдено</td>
+<td><img src="https://img.shields.io/badge/PASSED-brightgreen"><br>Пройдено</td>
 <td>Verification completed successfully.<br>Проверка выполнена успешно. Фактический результат соответствует ожидаемому.</td>
 </tr>
 <tr>
-<td><img src="https://img.shields.io/badge/FAILED-red?style=flat-square"><br>Не пройдено</td>
+<td><img src="https://img.shields.io/badge/FAILED-red"><br>Не пройдено</td>
 <td>Actual result does not match the expected result.<br>Фактический результат не соответствует ожидаемому.</td>
 </tr>
 <tr>
-<td><img src="https://img.shields.io/badge/BLOCKED-orange?style=flat-square"><br>Заблокировано</td>
+<td><img src="https://img.shields.io/badge/BLOCKED-orange"><br>Заблокировано</td>
 <td>Verification cannot be performed due to a blocking issue.<br>Проверку невозможно выполнить из-за блокирующей проблемы.</td>
 </tr>
 <tr>
-<td><img src="https://img.shields.io/badge/NOT%20EXECUTED-lightgrey?style=flat-square"><br>Не выполнено</td>
+<td><img src="https://img.shields.io/badge/NOT_EXECUTED-lightgrey"><br>Не выполнено</td>
 <td>Verification has not been performed yet.<br>Проверка ещё не выполнялась.</td>
 </tr>
 </table>
 
 <h2>📋 06. Checklist Structure — Структура чек-листов</h2>
 
-Each checklist follows a consistent documentation structure:
-
 Каждый чек-лист оформлен по единой структуре документации:
 
-Checklist Information — Информация о чек-листе
-
-Preconditions — Предусловия
-
-Test Data — Тестовые данные
-
-Test Environment — Тестовое окружение
-
-Verification Checklist — Список проверок
-
-Expected Result — Ожидаемый результат
-
-Actual Result — Фактический результат
-
-Checklist Execution Status — Статус выполнения чек-листа
-
-Attachments — Вложения
+<table>
+<tr>
+<th align="left" width="50%">Section — Раздел</th>
+<th align="left">Description — Описание</th>
+</tr>
+<tr><td><b>Checklist Information — Информация о чек-листе</b></td><td>Основные сведения о проверке.</td></tr>
+<tr><td><b>Preconditions — Предусловия</b></td><td>Условия, необходимые перед началом проверки.</td></tr>
+<tr><td><b>Test Data — Тестовые данные</b></td><td>Данные, используемые при тестировании.</td></tr>
+<tr><td><b>Test Environment — Тестовое окружение</b></td><td>Информация об операционной системе, браузере и приложении.</td></tr>
+<tr><td><b>Verification Checklist — Список проверок</b></td><td>Перечень проверяемых функций и условий.</td></tr>
+<tr><td><b>Expected Result — Ожидаемый результат</b></td><td>Ожидаемое поведение приложения.</td></tr>
+<tr><td><b>Actual Result — Фактический результат</b></td><td>Результат, полученный при выполнении проверки.</td></tr>
+<tr><td><b>Checklist Execution Status — Статус выполнения чек-листа</b></td><td>Общий статус и статистика выполнения проверок.</td></tr>
+<tr><td><b>Attachments — Вложения</b></td><td>Скриншоты и другие подтверждающие материалы.</td></tr>
+</table>
 
 <h2>📈 07. Portfolio Summary — Итоги портфолио</h2>
 
@@ -231,19 +213,14 @@ Attachments — Вложения
 </tr>
 </table>
 
-The collection demonstrates practical knowledge of checklist design, functional testing coverage, test documentation and structured QA workflows.
-
 Данная коллекция демонстрирует практические знания в разработке чек-листов, определении покрытия функционального тестирования, оформлении тестовой документации и организации структурированных QA-процессов.
 
 <hr>
 
 <div align="center">
 
-<strong>QA ENGINEER PORTFOLIO</strong>
-
-ПОРТФОЛИО QA-ИНЖЕНЕРА
-
-Manual Testing | Ручное тестирование · Functional Testing | Функциональное тестирование · QA Documentation | QA-документация
+<p><strong>QA ENGINEER PORTFOLIO</strong></p>
+<p>ПОРТФОЛИО QA-ИНЖЕНЕРА</p>
+<p>Manual Testing | Ручное тестирование · Functional Testing | Функциональное тестирование · QA Documentation | QA-документация</p>
 
 </div>
-
