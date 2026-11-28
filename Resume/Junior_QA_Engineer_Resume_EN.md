@@ -1,60 +1,69 @@
-<div align="center">
+ <div align="center">
 
-# EGOR BORTNIK
+<h1>👨‍💻 EGOR BORTNIK</h1>
+<h2>JUNIOR QA ENGINEER | MANUAL QA</h2>
+<p><strong>Tiraspol, Moldova</strong></p>
 
-### JUNIOR QA ENGINEER | MANUAL QA
+<p>
+<a href="mailto:bortnik10000@mail.ru">Email</a> ·
+<a href="https://github.com/BortnikEgor/Junior-qa-portfolio">GitHub Portfolio</a>
+</p>
 
-**Tiraspol, Moldova**
-
-[Email](mailto:bortnik10000@mail.ru) ·
-[GitHub Portfolio](https://github.com/BortnikEgor/Junior-qa-portfolio)
+<img src="https://img.shields.io/badge/Position-Junior_QA_Engineer-blue">
+<img src="https://img.shields.io/badge/Specialization-Manual_QA-green">
+<img src="https://img.shields.io/badge/API-Postman-orange">
+<img src="https://img.shields.io/badge/SQL-Database_Testing-blue">
+<img src="https://img.shields.io/badge/Portfolio-GitHub-black">
 
 </div>
 
----
+<hr>
+
+<h2>1. PROFESSIONAL PROFILE</h2>
 
 <table>
 <tr>
 <td width="100%" align="center">
 
-**PROFESSIONAL PROFILE**
+<strong>JUNIOR QA ENGINEER | MANUAL TESTING</strong>
 
-Entry-level QA Engineer with practical knowledge of manual web application testing.
+Aspiring Software QA Engineer with practical knowledge of manual web application testing.
 
 </td>
 </tr>
 </table>
 
-## ABOUT ME
+<h2>2. ABOUT ME</h2>
 
-I have over 13 years of professional experience in the banking sector, working as a **Senior Economic Security Inspector**.
+I have over 13 years of professional experience in the banking sector, working as a Senior Economic Security Inspector.
 
-My professional experience includes working with information, analyzing documents, identifying discrepancies, and following established procedures.
+My professional background includes working with information, analyzing documents, identifying discrepancies, and following established procedures.
 
-I am currently developing my skills in Manual QA, completing practical assignments, and building a professional QA portfolio.
+I am currently developing my skills in Manual QA, completing practical testing assignments, and building a professional QA portfolio.
 
----
+<hr>
 
-## TECHNICAL SKILLS
+<h2>3. TECHNICAL SKILLS</h2>
 
 <table>
-<thead>
 <tr>
-<th align="left" width="25%">Area</th>
+<th align="left">Area</th>
 <th align="left">Skills and Technologies</th>
 </tr>
-</thead>
-<tbody>
 <tr>
 <td><strong>Testing</strong></td>
 <td>Manual Testing, Functional Testing, Regression Testing</td>
 </tr>
 <tr>
 <td><strong>Test Design</strong></td>
-<td>Test Cases, Checklists, Bug Reports, BVA, Equivalence Partitioning</td>
+<td>BVA, Equivalence Partitioning, Decision Tables, State Transition Testing, Pairwise Testing, Error Guessing</td>
 </tr>
 <tr>
-<td><strong>API</strong></td>
+<td><strong>Test Documentation</strong></td>
+<td>Test Plans, Test Cases, Checklists, Bug Reports, Test Summary / Execution Reports</td>
+</tr>
+<tr>
+<td><strong>API Testing</strong></td>
 <td>REST API, HTTP Methods, Postman</td>
 </tr>
 <tr>
@@ -63,7 +72,7 @@ I am currently developing my skills in Manual QA, completing practical assignmen
 </tr>
 <tr>
 <td><strong>Databases</strong></td>
-<td>SQL, SELECT, WHERE, JOIN, GROUP BY, HAVING, Subqueries</td>
+<td>SQL, SELECT, WHERE, JOIN, GROUP BY, HAVING</td>
 </tr>
 <tr>
 <td><strong>Tools</strong></td>
@@ -73,71 +82,82 @@ I am currently developing my skills in Manual QA, completing practical assignmen
 <td><strong>Version Control</strong></td>
 <td>Git, GitHub</td>
 </tr>
-</tbody>
 </table>
 
----
+<hr>
 
-## PRACTICAL PROJECTS
+<h2>4. PRACTICAL PROJECTS</h2>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 01. Functional Testing
+<h3>01. FUNCTIONAL TESTING</h3>
+<strong>Web Application Testing</strong>
 
-- Creating test cases and checklists.
-- Positive, negative, and boundary testing.
-- Testing user registration and authentication.
-- Testing e-commerce functionality.
+<ul>
+<li>Preparing test cases and checklists.</li>
+<li>Performing positive, negative, and boundary value testing.</li>
+<li>Testing user registration and authentication.</li>
+<li>Testing e-commerce functionality.</li>
+</ul>
 
 </td>
 <td width="50%" valign="top">
 
-### 02. API Testing
+<h3>02. API TESTING</h3>
+<strong>REST API Testing</strong>
 
-- Testing REST APIs using Postman.
-- Working with GET, POST, PUT, PATCH, and DELETE.
-- Validating HTTP status codes.
-- Analyzing request parameters and server responses.
+<ul>
+<li>Testing REST APIs using Postman.</li>
+<li>Working with GET, POST, PUT, PATCH, and DELETE methods.</li>
+<li>Validating HTTP status codes.</li>
+<li>Analyzing request and server response data.</li>
+</ul>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 03. Database Testing
+<h3>03. DATABASE TESTING</h3>
+<strong>SQL and Data Validation</strong>
 
-- Writing SQL queries.
-- Data validation using JOIN and subqueries.
-- Comparing data between the user interface, API, and database.
+<ul>
+<li>Writing SQL queries.</li>
+<li>Validating data using JOINs and subqueries.</li>
+<li>Comparing data between the UI, API, and database.</li>
+</ul>
 
 </td>
 <td width="50%" valign="top">
 
-### 04. Integration Testing
+<h3>04. INTEGRATION TESTING</h3>
+<strong>End-to-End Integration Scenarios</strong>
 
-- Testing interaction between UI, API, and database.
-- Analyzing complete user scenarios.
-- Investigating discrepancies between system components.
+<ul>
+<li>Testing interactions between UI, API, and database components.</li>
+<li>Analyzing complete user workflows.</li>
+<li>Identifying causes of inconsistencies between system components.</li>
+</ul>
 
 </td>
 </tr>
 </table>
 
----
+<hr>
 
-## WORK EXPERIENCE
+<h2>5. WORK EXPERIENCE</h2>
 
 <table>
 <tr>
 <td width="100%">
 
-### Senior Economic Security Inspector
+<h3>Senior Economic Security Inspector</h3>
 
-**Banking Sector**
+<strong>Banking Sector</strong>
 
-`06 June 2013 – Present`
+<p><code>June 6, 2013 – Present</code></p>
 
 Over 13 years of professional experience.
 
@@ -145,55 +165,67 @@ Over 13 years of professional experience.
 </tr>
 </table>
 
----
+<hr>
 
-## EDUCATION
-
-**Tiraspol Law Institute**
-
-Major: Law
-
-Graduation Year: 2012
-
----
-
-## LANGUAGES
+<h2>6. EDUCATION</h2>
 
 <table>
 <tr>
-<td width="50%">
+<td width="100%">
 
-**Russian**
+<h3>Tiraspol Law Institute</h3>
 
-Native language
+<strong>Field of Study:</strong> Law
 
-</td>
-<td width="50%">
+<strong>Graduation Year:</strong> 2012
 
-**English**
-
-Beginner level, currently improving language skills.
+<strong>Location:</strong> Tiraspol, Moldova
 
 </td>
 </tr>
 </table>
 
----
+<hr>
 
-## ADDITIONAL INFORMATION
+<h2>7. LANGUAGES</h2>
 
-- Practical self-study in Manual QA.
-- Developing web application and API testing skills.
-- Building and expanding a QA portfolio on GitHub.
+<table>
+<tr>
+<th align="left">Language</th>
+<th align="left">Proficiency Level</th>
+</tr>
+<tr>
+<td><strong>Russian</strong></td>
+<td>Native</td>
+</tr>
+<tr>
+<td><strong>English</strong></td>
+<td>Beginner (currently improving language skills)</td>
+</tr>
+</table>
 
----
+<hr>
+
+<h2>8. ADDITIONAL INFORMATION</h2>
+
+<ul>
+<li>Continuously developing practical Manual QA skills.</li>
+<li>Improving web application and API testing skills.</li>
+<li>Building and maintaining a QA portfolio on GitHub.</li>
+</ul>
+
+<hr>
 
 <div align="center">
 
-### QA ENGINEER PORTFOLIO
+<h2>QA ENGINEER PORTFOLIO</h2>
 
-[View GitHub Portfolio](https://github.com/BortnikEgor/Junior-qa-portfolio)
+<p>
+<a href="https://github.com/BortnikEgor/Junior-qa-portfolio">
+<strong>VIEW GITHUB PORTFOLIO</strong>
+</a>
+</p>
 
-**Egor Bortnik · 2026**
+<p><strong>Egor Bortnik · 2026</strong></p>
 
 </div>
