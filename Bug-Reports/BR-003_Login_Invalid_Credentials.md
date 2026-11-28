@@ -6,119 +6,134 @@
 <h2>LOGIN ACCEPTS INVALID CREDENTIALS</h2>
 <p><strong>Авторизация принимает неверные учётные данные</strong></p>
 
-<img src="https://img.shields.io/badge/MODULE-AUTHENTICATION-blue?style=for-the-badge"> <img src="https://img.shields.io/badge/SEVERITY-CRITICAL-red?style=for-the-badge"> <img src="https://img.shields.io/badge/PRIORITY-HIGH-red?style=for-the-badge"> <img src="https://img.shields.io/badge/STATUS-UNVERIFIED-lightgrey?style=for-the-badge">
-
-<p>Manual Testing (Ручное тестирование) | Authentication (Аутентификация) | Bug Report (Отчёт об ошибке)</p>
+<img src="https://img.shields.io/badge/Project-Automation_Exercise-blue">
+<img src="https://img.shields.io/badge/Module-Authentication-blue">
+<img src="https://img.shields.io/badge/Severity-Critical-red">
+<img src="https://img.shields.io/badge/Priority-High-red">
+<img src="https://img.shields.io/badge/Status-UNVERIFIED-lightgrey">
 
 </div>
 
 <hr>
 
-<h2>📌 01. Bug Report Overview — Общая информация об ошибке</h2>
+<h2>1. Bug Report Information — Информация об ошибке</h2>
 
 <table>
-<tr><td width="32%"><b>Bug ID — Идентификатор ошибки</b></td><td>BR-003</td></tr>
-<tr><td><b>Title — Название</b></td><td>Login Accepts Invalid Credentials — Авторизация принимает неверные учётные данные</td></tr>
-<tr><td><b>Module — Модуль</b></td><td>User Authentication — Аутентификация пользователя</td></tr>
-<tr><td><b>Component — Компонент</b></td><td>Login Form — Форма входа</td></tr>
-<tr><td><b>Severity — Серьёзность</b></td><td>Critical — Критическая (предварительная оценка)</td></tr>
-<tr><td><b>Priority — Приоритет</b></td><td>High — Высокий (предварительная оценка)</td></tr>
-<tr><td><b>Bug Type — Тип ошибки</b></td><td>Functional / Security — Функциональная / Ошибка безопасности</td></tr>
-<tr><td><b>Reproducibility — Воспроизводимость</b></td><td>Not verified — Не проверена</td></tr>
-<tr><td><b>Status — Статус</b></td><td>Unverified — Не подтверждена (пример отчёта)</td></tr>
-<tr><td><b>Test Application — Тестируемое приложение</b></td><td>Automation Exercise</td></tr>
+<tr><th>Parameter — Параметр</th><th>Value — Значение</th></tr>
+<tr><td>Bug ID — ID ошибки</td><td>BR-003</td></tr>
+<tr><td>Title — Название</td><td>Login Accepts Invalid Credentials</td></tr>
+<tr><td>Module — Модуль</td><td>User Authentication — Аутентификация пользователя</td></tr>
+<tr><td>Component — Компонент</td><td>Login Form — Форма входа</td></tr>
+<tr><td>Severity — Серьёзность</td><td>Critical — Критическая (предварительная оценка)</td></tr>
+<tr><td>Priority — Приоритет</td><td>High — Высокий (предварительная оценка)</td></tr>
+<tr><td>Bug Type — Тип ошибки</td><td>Functional / Security — Функциональная / Безопасность</td></tr>
+<tr><td>Reproducibility — Воспроизводимость</td><td>Not verified — Не проверена</td></tr>
+<tr><td>Status — Статус</td><td>Unverified — Не подтверждена</td></tr>
+<tr><td>Test Application — Тестовое приложение</td><td>Automation Exercise</td></tr>
 </table>
 
-<h2>💻 02. Test Environment — Тестовое окружение</h2>
-
-<table>
-<tr><td width="32%"><b>Operating System — Операционная система</b></td><td>macOS</td></tr>
-<tr><td><b>Browser — Браузер</b></td><td>Google Chrome</td></tr>
-<tr><td><b>Application — Приложение</b></td><td>Automation Exercise</td></tr>
-<tr><td><b>Environment — Среда тестирования</b></td><td>Public Demo Application — Публичное демонстрационное приложение</td></tr>
-<tr><td><b>URL — Адрес приложения</b></td><td><a href="https://automationexercise.com/">https://automationexercise.com/</a></td></tr>
-</table>
-
-<h2>🔐 03. Preconditions — Предусловия</h2>
+<h2>2. Preconditions — Предусловия</h2>
 
 <ol>
-<li>A user account has been registered successfully. — Учётная запись пользователя успешно зарегистрирована.</li>
-<li>The correct account email address is known. — Известен правильный Email-адрес зарегистрированной учётной записи.</li>
-<li>The user is logged out. — Пользователь вышел из учётной записи.</li>
-<li>The Signup / Login page is accessible. — Страница регистрации / входа доступна.</li>
+<li>Веб-приложение доступно.</li>
+<li>В системе успешно зарегистрирована учётная запись пользователя.</li>
+<li>Известен Email-адрес зарегистрированной учётной записи.</li>
+<li>Пользователь не авторизован в системе.</li>
+<li>Открыта страница Signup / Login.</li>
 </ol>
 
-<h2>📦 04. Test Data — Тестовые данные</h2>
+<h2>3. Test Data — Тестовые данные</h2>
 
 <table>
-<tr><th align="left">Parameter — Параметр</th><th align="left">Test Data — Тестовые данные</th></tr>
-<tr><td><b>Registered Email — Зарегистрированный Email</b></td><td>registered.test@example.com (placeholder — пример)</td></tr>
-<tr><td><b>Password — Пароль</b></td><td>IncorrectPassword123! — Неверный пароль</td></tr>
+<tr><th>Parameter — Параметр</th><th>Test Data — Тестовые данные</th></tr>
+<tr><td>Registered Email — Зарегистрированный Email</td><td><code>registered.test@example.com</code> (пример)</td></tr>
+<tr><td>Password — Пароль</td><td><code>IncorrectPassword123!</code> (неверный пароль)</td></tr>
 </table>
 
-<h2>🔄 05. Steps to Reproduce — Шаги воспроизведения</h2>
+<h2>4. Steps to Reproduce — Шаги воспроизведения</h2>
 
 <table>
-<tr><th align="center" width="8%">Step — Шаг</th><th align="left">Action — Действие</th></tr>
-<tr><td align="center">1</td><td>Open the Automation Exercise website. — Открыть сайт Automation Exercise.</td></tr>
-<tr><td align="center">2</td><td>Click Signup / Login. — Нажать Signup / Login (Регистрация / Вход).</td></tr>
-<tr><td align="center">3</td><td>Locate the Login to your account form. — Найти форму Login to your account (Вход в учётную запись).</td></tr>
-<tr><td align="center">4</td><td>Enter the email address of an existing account. — Ввести Email-адрес существующей учётной записи.</td></tr>
-<tr><td align="center">5</td><td>Enter an incorrect password. — Ввести неверный пароль.</td></tr>
-<tr><td align="center">6</td><td>Click the Login button. — Нажать кнопку Login (Войти).</td></tr>
-<tr><td align="center">7</td><td>Observe the authentication result. — Проверить результат аутентификации.</td></tr>
+<tr><th>Step — Шаг</th><th>Action — Действие</th></tr>
+<tr><td>1</td><td>Открыть сайт Automation Exercise.</td></tr>
+<tr><td>2</td><td>Нажать кнопку Signup / Login.</td></tr>
+<tr><td>3</td><td>Найти форму Login to your account.</td></tr>
+<tr><td>4</td><td>Ввести Email-адрес существующей учётной записи.</td></tr>
+<tr><td>5</td><td>Ввести неверный пароль: <code>IncorrectPassword123!</code>.</td></tr>
+<tr><td>6</td><td>Нажать кнопку Login.</td></tr>
+<tr><td>7</td><td>Проверить результат попытки авторизации.</td></tr>
 </table>
 
-<h2>❌ 06. Actual Result — Фактический результат</h2>
-
-Hypothetical result — not verified. — Предполагаемый результат — не проверен.
-
-The application authenticates the user despite the incorrect password and grants access to the account.
-
-Приложение выполняет аутентификацию пользователя, несмотря на неверный пароль, и предоставляет доступ к учётной записи.
-
-<h2>✅ 07. Expected Result — Ожидаемый результат</h2>
-
-The application should: — Приложение должно:
+<h2>5. Expected Result — Ожидаемый результат</h2>
 
 <ol>
-<li>Reject incorrect login credentials. — Отклонить неверные учётные данные для входа.</li>
-<li>Prevent unauthorized access to the account. — Не допустить несанкционированного доступа к учётной записи.</li>
-<li>Display an appropriate authentication error message. — Отобразить соответствующее сообщение об ошибке аутентификации.</li>
-<li>Keep the user on the login page. — Оставить пользователя на странице входа.</li>
+<li>Приложение отклоняет неверные учётные данные.</li>
+<li>Авторизация пользователя не выполняется.</li>
+<li>Доступ к учётной записи не предоставляется.</li>
+<li>Отображается понятное сообщение об ошибке аутентификации.</li>
+<li>Пользователь остаётся на странице входа.</li>
 </ol>
 
-<h2>⚠️ 08. Severity & Priority — Серьёзность и приоритет</h2>
+<h2>6. Actual Result — Фактический результат</h2>
+
+<p><strong>Hypothetical Result — Предполагаемый результат (не подтверждён тестированием)</strong></p>
+
+<ol>
+<li>Приложение принимает неверный пароль.</li>
+<li>Авторизация пользователя успешно выполняется, несмотря на некорректные учётные данные.</li>
+<li>Пользователю предоставляется доступ к существующей учётной записи.</li>
+<li>Проверка корректности пароля предположительно работает неправильно.</li>
+</ol>
+
+<h2>7. Severity & Priority — Серьёзность и приоритет</h2>
 
 <table>
-<tr><td width="32%"><b>Severity — Серьёзность</b></td><td>Critical — Критическая. Только если несанкционированный доступ будет подтверждён.</td></tr>
-<tr><td><b>Priority — Приоритет</b></td><td>High — Высокий (предварительная оценка).</td></tr>
-<tr><td><b>Justification — Обоснование</b></td><td>Successful authentication with an incorrect password would represent a serious account security issue and could allow unauthorized access to user accounts. — Успешная аутентификация с неверным паролем будет представлять серьёзную проблему безопасности и может позволить получить несанкционированный доступ к учётным записям пользователей.</td></tr>
+<tr><th>Parameter — Параметр</th><th>Description — Описание</th></tr>
+<tr><td>Severity — Серьёзность</td><td>Critical — Критическая (только если несанкционированный доступ подтверждён).</td></tr>
+<tr><td>Priority — Приоритет</td><td>High — Высокий (предварительная оценка).</td></tr>
+<tr><td>Justification — Обоснование</td><td>Успешная авторизация с неверным паролем представляет серьёзную угрозу безопасности. Такое поведение может привести к несанкционированному доступу к учётным записям пользователей и компрометации их данных.</td></tr>
 </table>
 
-<h2>🔁 09. Reproducibility — Воспроизводимость</h2>
+<h2>8. Reproducibility — Воспроизводимость</h2>
 
-Not verified. — Не проверена.
+<p>Не проверена.</p>
 
-If the issue is observed, repeat the test using the same registered email address and an incorrect password to confirm whether the behavior is consistent.
+<p>Для определения воспроизводимости необходимо повторить проверку с использованием того же зарегистрированного Email-адреса и нескольких вариантов неверного пароля.</p>
 
-Если проблема будет обнаружена, необходимо повторить тест с тем же зарегистрированным Email-адресом и неверным паролем, чтобы проверить стабильность воспроизведения.
+<h2>9. Environment — Окружение</h2>
 
-<h2>📎 10. Evidence — Доказательства</h2>
+<table>
+<tr><th>Parameter — Параметр</th><th>Value — Значение</th></tr>
+<tr><td>Operating System — ОС</td><td>macOS</td></tr>
+<tr><td>Browser — Браузер</td><td>Google Chrome</td></tr>
+<tr><td>Application — Приложение</td><td>Automation Exercise</td></tr>
+<tr><td>Environment — Среда</td><td>Public Demo Application</td></tr>
+<tr><td>URL — Адрес приложения</td><td><a href="https://automationexercise.com/">https://automationexercise.com/</a></td></tr>
+</table>
 
-Not attached. — Не приложены.
+<h2>10. Evidence — Доказательства</h2>
 
-After reproducing the issue, attach a screenshot showing the login response. Do not expose real passwords or personal account information.
+<p><strong>Evidence Status — Статус доказательств:</strong> Not attached — Не приложены.</p>
 
-После воспроизведения ошибки приложить скриншот с результатом попытки входа. Не допускать отображения реальных паролей и личной информации пользователя.
+<p>После воспроизведения проблемы необходимо приложить скриншот, на котором видны введённый Email-адрес, попытка входа с неверным паролем и фактическая реакция приложения. Необходимо исключить отображение реальных паролей и личной информации пользователя.</p>
+
+<h2>11. Test Execution — Результат проверки</h2>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/BUG%20STATUS-UNVERIFIED-lightgrey">
+
+<h3>UNVERIFIED — НЕ ПОДТВЕРЖДЕНО</h3>
+
+<p>Пример Bug Report. Дефект не подтверждён фактическим тестированием приложения.</p>
+
+</div>
 
 <hr>
 
 <div align="center">
 
-<h3>Junior QA Engineer Portfolio</h3>
-
-Manual Testing (Ручное тестирование) | Authentication (Аутентификация) | Security (Безопасность) | Bug Reports (Отчёты об ошибках)
+<p><strong>QA ENGINEER PORTFOLIO</strong></p>
+<p>Manual Testing | Authentication | Security | Bug Reports</p>
 
 </div>
 
