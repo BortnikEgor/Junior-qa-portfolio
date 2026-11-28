@@ -464,7 +464,7 @@ WHERE id = 1;</code></pre>
 
 <!-- ================================================== -->
 
-<h2 align="center">🟩 08. PRACTICAL QA SCENARIOS</h2>
+<h2 align="center">🟩 07. PRACTICAL QA SCENARIOS</h2>
 
 <p align="center">
   <strong>Практические сценарии тестирования базы данных</strong><br>
@@ -582,7 +582,7 @@ WHERE id = 1;</code></pre>
 
 <!-- ================================================== -->
 
-<h2 align="center">🟦 09. SQL QUICK REFERENCE</h2>
+<h2 align="center">🟦 08. SQL QUICK REFERENCE</h2>
 
 <p align="center">
   <strong>Краткий справочник SQL-команд</strong><br>
@@ -625,7 +625,7 @@ WHERE id = 1;</code></pre>
 
 <!-- ================================================== -->
 
-<h2 align="center">🟩 10. QA SKILLS DEMONSTRATED</h2>
+<h2 align="center">🟩 9. QA SKILLS DEMONSTRATED</h2>
 
 <p align="center">
   <strong>Продемонстрированные навыки</strong><br>
