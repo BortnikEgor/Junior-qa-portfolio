@@ -68,7 +68,7 @@
 </tr>
 <tr>
 <td><strong>Databases — Базы данных</strong></td>
-<td>SQL, SELECT, WHERE, JOIN, GROUP BY, HAVING, Subqueries</td>
+<td>SQL, SELECT, WHERE, JOIN, GROUP BY, HAVING</td>
 </tr>
 <tr>
 <td><strong>Tools — Инструменты</strong></td>
