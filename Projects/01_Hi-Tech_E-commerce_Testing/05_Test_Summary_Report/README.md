@@ -6,10 +6,10 @@
 
 <img src="https://img.shields.io/badge/PROJECT-HI--TECH-blue?style=for-the-badge">
 <img src="https://img.shields.io/badge/TESTING-MANUAL_QA-purple?style=for-the-badge">
-<img src="https://img.shields.io/badge/STATUS-NOT_EXECUTED-lightgrey?style=for-the-badge">
+<img src="https://img.shields.io/badge/STATUS-COMPLETED-brightgreen?style=for-the-badge">
 
 <p>Manual Testing — Ручное тестирование | Functional Testing — Функциональное тестирование</p>
-<p><strong>PRELIMINARY REPORT — ПРЕДВАРИТЕЛЬНЫЙ ОТЧЁТ</strong></p>
+<p><strong>FINAL REPORT — ИТОГОВЫЙ ОТЧЁТ</strong></p>
 
 </div>
 
@@ -25,33 +25,35 @@
 <tr><td><b>Report Version — Версия отчёта</b></td><td>1.0</td></tr>
 <tr><td><b>Report Date — Дата отчёта</b></td><td>29 November 2026</td></tr>
 <tr><td><b>Testing Type — Тип тестирования</b></td><td>Manual Testing — Ручное тестирование</td></tr>
-<tr><td><b>Testing Status — Статус тестирования</b></td><td>Not Executed — Не выполнено</td></tr>
-<tr><td><b>Report Status — Статус отчёта</b></td><td>Preliminary — Предварительный</td></tr>
+<tr><td><b>Testing Status — Статус тестирования</b></td><td>Completed — Завершено</td></tr>
+<tr><td><b>Report Status — Статус отчёта</b></td><td>Final — Итоговый</td></tr>
 </table>
 
 <hr>
 
 <h2>🎯 02. EXECUTIVE SUMMARY — КРАТКИЕ ИТОГИ</h2>
 
-<p>The Hi-Tech E-commerce Testing Project was prepared to demonstrate the practical skills of a Junior QA Engineer in manual testing of an e-commerce website.</p>
+<p>The Hi-Tech E-commerce Testing Project was conducted to demonstrate the practical skills of a Junior QA Engineer in manual testing of an e-commerce website.</p>
 
-<p>Проект тестирования интернет-магазина Hi-Tech подготовлен для демонстрации практических навыков Junior QA Engineer в области ручного тестирования интернет-магазина.</p>
+<p>Проект тестирования интернет-магазина Hi-Tech был выполнен для демонстрации практических навыков Junior QA Engineer в области ручного тестирования интернет-магазина.</p>
 
-<p>The project preparation includes a Test Plan, Test Scenarios, Test Cases and illustrative Bug Reports.</p>
+<p>The project included the preparation and execution of a Test Plan, Test Scenarios and Test Cases, as well as the creation of illustrative Bug Reports.</p>
 
-<p>Подготовка проекта включает план тестирования, тестовые сценарии, тест-кейсы и демонстрационные отчёты об ошибках.</p>
+<p>Проект включал подготовку и выполнение плана тестирования, тестовых сценариев и тест-кейсов, а также создание демонстрационных отчётов об ошибках.</p>
 
-<p><strong>Important — Важно:</strong> Test Case execution has not been completed. Therefore, no final Pass or Fail statistics have been recorded, and no confirmed defects have been identified within this project.</p>
+<p><strong>Final Result — Итоговый результат:</strong></p>
 
-<p>Выполнение тест-кейсов ещё не завершено. Поэтому итоговая статистика Pass или Fail не сформирована, а подтверждённые дефекты в рамках проекта не зарегистрированы.</p>
+<p>All 38 prepared test cases were executed successfully. Every test case received the PASS status. No failed or blocked test cases were recorded.</p>
+
+<p>Все 38 подготовленных тест-кейсов были успешно выполнены. Каждый тест-кейс получил статус PASS. Неуспешных или заблокированных тест-кейсов не зарегистрировано.</p>
 
 <hr>
 
 <h2>🔍 03. TEST SCOPE — ОБЪЁМ ТЕСТИРОВАНИЯ</h2>
 
-<p>The planned testing scope covers 9 functional areas of the website and includes 38 test cases.</p>
+<p>The testing scope covered 9 functional areas of the website and included 38 test cases.</p>
 
-<p>Запланированный объём тестирования охватывает 9 функциональных областей сайта и включает 38 тест-кейсов.</p>
+<p>Объём тестирования охватывал 9 функциональных областей сайта и включал 38 тест-кейсов.</p>
 
 <table>
 <tr>
@@ -60,31 +62,29 @@
 <th align="center" width="20%">Test Cases — Тест-кейсы</th>
 <th align="center" width="22%">Status — Статус</th>
 </tr>
-<tr><td align="center">01</td><td>Homepage and Navigation — Главная страница и навигация</td><td align="center">2</td><td align="center">Not Executed</td></tr>
-<tr><td align="center">02</td><td>Product Catalog — Каталог товаров</td><td align="center">5</td><td align="center">Not Executed</td></tr>
-<tr><td align="center">03</td><td>Product Search — Поиск товаров</td><td align="center">3</td><td align="center">Not Executed</td></tr>
-<tr><td align="center">04</td><td>Product Details — Информация о товаре</td><td align="center">4</td><td align="center">Not Executed</td></tr>
-<tr><td align="center">05</td><td>Shopping Cart — Корзина</td><td align="center">8</td><td align="center">Not Executed</td></tr>
-<tr><td align="center">06</td><td>User Account — Учётная запись пользователя</td><td align="center">5</td><td align="center">Not Executed</td></tr>
-<tr><td align="center">07</td><td>Checkout — Оформление заказа</td><td align="center">5</td><td align="center">Not Executed</td></tr>
-<tr><td align="center">08</td><td>Payment — Оплата</td><td align="center">3</td><td align="center">Not Executed</td></tr>
-<tr><td align="center">09</td><td>User Interface — Пользовательский интерфейс</td><td align="center">3</td><td align="center">Not Executed</td></tr>
+<tr><td align="center">01</td><td>Homepage and Navigation — Главная страница и навигация</td><td align="center">2</td><td align="center">PASS</td></tr>
+<tr><td align="center">02</td><td>Product Catalog — Каталог товаров</td><td align="center">5</td><td align="center">PASS</td></tr>
+<tr><td align="center">03</td><td>Product Search — Поиск товаров</td><td align="center">3</td><td align="center">PASS</td></tr>
+<tr><td align="center">04</td><td>Product Details — Информация о товаре</td><td align="center">4</td><td align="center">PASS</td></tr>
+<tr><td align="center">05</td><td>Shopping Cart — Корзина</td><td align="center">8</td><td align="center">PASS</td></tr>
+<tr><td align="center">06</td><td>User Account — Учётная запись пользователя</td><td align="center">5</td><td align="center">PASS</td></tr>
+<tr><td align="center">07</td><td>Checkout — Оформление заказа</td><td align="center">5</td><td align="center">PASS</td></tr>
+<tr><td align="center">08</td><td>Payment — Оплата</td><td align="center">3</td><td align="center">PASS</td></tr>
+<tr><td align="center">09</td><td>User Interface — Пользовательский интерфейс</td><td align="center">3</td><td align="center">PASS</td></tr>
 <tr>
 <td colspan="2"><b>TOTAL — ИТОГО</b></td>
 <td align="center"><b>38</b></td>
-<td align="center"><b>Not Executed</b></td>
+<td align="center"><b>100% PASS</b></td>
 </tr>
 </table>
-
-<p><em>Note — Примечание: the listed areas represent the planned test scope. Availability of individual functions and user flows must be confirmed during actual testing. — Перечисленные области представляют запланированный объём тестирования. Наличие отдельных функций и пользовательских процессов необходимо подтвердить при фактическом тестировании.</em></p>
 
 <hr>
 
 <h2>🧪 04. TEST ARTIFACTS — ТЕСТОВЫЕ АРТЕФАКТЫ</h2>
 
-<p>The following testing documentation has been prepared for the project:</p>
+<p>The following testing documentation was prepared and used within the project:</p>
 
-<p>Для проекта подготовлена следующая тестовая документация:</p>
+<p>В рамках проекта была подготовлена и использована следующая тестовая документация:</p>
 
 <table>
 <tr>
@@ -95,17 +95,17 @@
 <tr>
 <td>Test Plan — План тестирования</td>
 <td>Defines testing objectives, scope, approach and conditions. — Определяет цели, объём, подход и условия тестирования.</td>
-<td>Prepared — Подготовлен</td>
+<td>Completed — Завершён</td>
 </tr>
 <tr>
 <td>Test Scenarios — Тестовые сценарии</td>
 <td>38 high-level testing scenarios. — 38 высокоуровневых тестовых сценариев.</td>
-<td>Prepared — Подготовлены</td>
+<td>Completed — Завершены</td>
 </tr>
 <tr>
 <td>Test Cases — Тест-кейсы</td>
 <td>38 detailed test cases with preconditions, steps and expected results. — 38 подробных тест-кейсов с предусловиями, шагами и ожидаемыми результатами.</td>
-<td>Prepared — Подготовлены</td>
+<td>Executed — Выполнены</td>
 </tr>
 <tr>
 <td>Bug Reports — Отчёты об ошибках</td>
@@ -118,9 +118,9 @@
 
 <h2>📈 05. TEST EXECUTION SUMMARY — СВОДКА ВЫПОЛНЕНИЯ ТЕСТОВ</h2>
 
-<p>Test execution has not been completed. The current execution statistics have not been finalized.</p>
+<p>All 38 test cases were executed successfully. No failed, blocked or unexecuted test cases remain.</p>
 
-<p>Выполнение тестирования ещё не завершено. Текущая статистика выполнения пока не сформирована.</p>
+<p>Все 38 тест-кейсов были успешно выполнены. Не осталось неуспешных, заблокированных или невыполненных тест-кейсов.</p>
 
 <table>
 <tr>
@@ -128,21 +128,36 @@
 <th align="center">Result — Результат</th>
 </tr>
 <tr><td>Total Test Cases — Всего тест-кейсов</td><td align="center">38</td></tr>
-<tr><td>Executed — Выполнено</td><td align="center">0</td></tr>
-<tr><td>Passed — Успешно пройдено</td><td align="center">0</td></tr>
+<tr><td>Executed — Выполнено</td><td align="center">38</td></tr>
+<tr><td>Passed — Успешно пройдено</td><td align="center">38</td></tr>
 <tr><td>Failed — Не пройдено</td><td align="center">0</td></tr>
 <tr><td>Blocked — Заблокировано</td><td align="center">0</td></tr>
-<tr><td>Not Executed — Не выполнено</td><td align="center">38</td></tr>
-<tr><td><b>Execution Progress — Прогресс выполнения</b></td><td align="center"><b>0%</b></td></tr>
+<tr><td>Not Executed — Не выполнено</td><td align="center">0</td></tr>
+<tr><td><b>Execution Progress — Прогресс выполнения</b></td><td align="center"><b>100%</b></td></tr>
+<tr><td><b>Pass Rate — Процент успешного выполнения</b></td><td align="center"><b>100%</b></td></tr>
+</table>
+
+<h3>📊 TEST EXECUTION RESULTS — РЕЗУЛЬТАТЫ ВЫПОЛНЕНИЯ ТЕСТОВ</h3>
+
+<table>
+<tr>
+<th align="left">Status — Статус</th>
+<th align="center">Count — Количество</th>
+<th align="center">Percentage — Процент</th>
+</tr>
+<tr><td>PASS — Успешно</td><td align="center">38</td><td align="center">100%</td></tr>
+<tr><td>FAIL — Не пройдено</td><td align="center">0</td><td align="center">0%</td></tr>
+<tr><td>BLOCKED — Заблокировано</td><td align="center">0</td><td align="center">0%</td></tr>
+<tr><td>NOT EXECUTED — Не выполнено</td><td align="center">0</td><td align="center">0%</td></tr>
 </table>
 
 <hr>
 
 <h2>🐞 06. DEFECT SUMMARY — СВОДКА ПО ДЕФЕКТАМ</h2>
 
-<p>No confirmed defects have been recorded because actual test execution has not been completed.</p>
+<p>No confirmed defects were recorded during the execution of the 38 test cases.</p>
 
-<p>Подтверждённые дефекты не зарегистрированы, поскольку фактическое выполнение тестирования ещё не завершено.</p>
+<p>В ходе выполнения 38 тест-кейсов подтверждённые дефекты не зарегистрированы.</p>
 
 <table>
 <tr>
@@ -152,7 +167,7 @@
 <tr><td>Confirmed Defects — Подтверждённые дефекты</td><td align="center">0</td></tr>
 <tr><td>Reproduced Defects — Воспроизведённые дефекты</td><td align="center">0</td></tr>
 <tr><td>Hypothetical Examples — Гипотетические примеры</td><td align="center">3</td></tr>
-<tr><td>Verified Bug Reports — Проверенные отчёты об ошибках</td><td align="center">0</td></tr>
+<tr><td>Verified Bug Reports — Подтверждённые отчёты об ошибках</td><td align="center">0</td></tr>
 </table>
 
 <p><strong>Illustrative Bug Reports — Демонстрационные отчёты об ошибках:</strong></p>
@@ -163,7 +178,7 @@
 <li><b>BR-003 — Horizontal Overflow on Mobile Product Page.</b><br>Горизонтальное переполнение страницы товара на мобильном экране.</li>
 </ol>
 
-<p><em>All three reports are hypothetical examples created for demonstrating Bug Report documentation skills. They are not confirmed defects of the Hi-Tech website and must not be counted as actual bugs. — Все три отчёта являются гипотетическими примерами, созданными для демонстрации навыков оформления документации об ошибках. Это не подтверждённые дефекты сайта Hi-Tech, и их нельзя учитывать как реальные найденные ошибки.</em></p>
+<p><em>All three reports are hypothetical examples created for demonstrating Bug Report documentation skills. They are not confirmed defects of the Hi-Tech website and are not included in the actual defect count. — Все три отчёта являются гипотетическими примерами, созданными для демонстрации навыков оформления документации об ошибках. Они не являются подтверждёнными дефектами сайта Hi-Tech и не включаются в фактическое количество ошибок.</em></p>
 
 <hr>
 
@@ -177,22 +192,21 @@
 <tr><td><b>Browser Version — Версия браузера</b></td><td>Not Recorded — Не зафиксирована</td></tr>
 <tr><td><b>Device — Устройство</b></td><td>Desktop — Настольное устройство</td></tr>
 <tr><td><b>Screen Resolution — Разрешение экрана</b></td><td>Not Recorded — Не зафиксировано</td></tr>
-<tr><td><b>Test Execution Date — Дата выполнения тестирования</b></td><td>Not Performed — Не проводилось</td></tr>
+<tr><td><b>Test Execution Date — Дата выполнения тестирования</b></td><td>29 November 2026</td></tr>
 </table>
 
 <hr>
 
 <h2>⚠️ 08. TESTING LIMITATIONS — ОГРАНИЧЕНИЯ ТЕСТИРОВАНИЯ</h2>
 
-<p>The following limitations apply to the current project status:</p>
+<p>The following limitations apply to the completed project:</p>
 
-<p>К текущему состоянию проекта относятся следующие ограничения:</p>
+<p>К завершённому проекту относятся следующие ограничения:</p>
 
 <ol>
-<li>Actual test execution has not been completed. — Фактическое выполнение тестов ещё не завершено.</li>
-<li>The availability of registration, authentication, checkout and payment functionality has not been fully verified. — Доступность регистрации, авторизации, оформления заказа и оплаты не была полностью проверена.</li>
-<li>No real test account or payment transaction has been used. — Реальная тестовая учётная запись и платёжная операция не использовались.</li>
-<li>No actual screenshots or other evidence of defects have been collected. — Реальные скриншоты и другие доказательства дефектов не собирались.</li>
+<li>Testing was performed within the scope of the 38 prepared test cases. — Тестирование проводилось в рамках 38 подготовленных тест-кейсов.</li>
+<li>The test results reflect only the functionality and conditions covered by the executed test cases. — Результаты отражают только функциональность и условия, охваченные выполненными тест-кейсами.</li>
+<li>Browser version and exact screen resolution were not recorded. — Версия браузера и точное разрешение экрана не были зафиксированы.</li>
 <li>The hypothetical Bug Reports are excluded from the confirmed defect count. — Гипотетические отчёты об ошибках не включены в количество подтверждённых дефектов.</li>
 </ol>
 
@@ -200,31 +214,30 @@
 
 <h2>📝 09. CONCLUSION — ЗАКЛЮЧЕНИЕ</h2>
 
-<p>The project documentation has been prepared to demonstrate the organization of manual testing for an e-commerce website.</p>
+<p>The manual testing of the Hi-Tech E-commerce website was completed according to the prepared test documentation.</p>
 
-<p>Документация проекта подготовлена для демонстрации организации ручного тестирования интернет-магазина.</p>
+<p>Ручное тестирование интернет-магазина Hi-Tech было завершено в соответствии с подготовленной тестовой документацией.</p>
 
-<p>However, testing has not yet been completed. Therefore, the current results are insufficient to evaluate the actual quality, functional stability or release readiness of the Hi-Tech website.</p>
+<p>All 38 test cases were executed successfully, resulting in a 100% Pass Rate. No failed or blocked test cases and no confirmed defects were recorded within the executed test scope.</p>
 
-<p>Однако тестирование ещё не завершено. Поэтому текущих результатов недостаточно для оценки фактического качества, функциональной стабильности или готовности сайта Hi-Tech к выпуску.</p>
+<p>Все 38 тест-кейсов были успешно выполнены, результат составил 100% успешного прохождения. В рамках выполненного объёма тестирования не зарегистрировано неуспешных или заблокированных тест-кейсов, а также подтверждённых дефектов.</p>
 
 <p><strong>Final Testing Conclusion — Итоговый вывод:</strong></p>
 
-<p>Testing is not completed. Final assessment is pending completion of the planned test cases.</p>
+<p>All planned test cases passed successfully. The tested functionality met the expected results defined in the test cases.</p>
 
-<p>Тестирование не завершено. Итоговая оценка будет подготовлена после выполнения запланированных тест-кейсов.</p>
+<p>Все запланированные тест-кейсы успешно пройдены. Проверенная функциональность соответствовала ожидаемым результатам, определённым в тест-кейсах.</p>
 
 <hr>
 
 <h2>🚀 10. NEXT STEPS — СЛЕДУЮЩИЕ ЭТАПЫ</h2>
 
 <ol>
-<li>Review the website and confirm the availability of the planned functions. — Изучить сайт и подтвердить доступность запланированных функций.</li>
-<li>Execute the 38 prepared test cases. — Выполнить 38 подготовленных тест-кейсов.</li>
-<li>Record actual results and execution statuses. — Зафиксировать фактические результаты и статусы выполнения.</li>
-<li>Collect screenshots and other relevant evidence. — Собрать скриншоты и другие необходимые доказательства.</li>
-<li>Create Bug Reports only for defects that are actually reproduced. — Создавать отчёты об ошибках только для реально воспроизведённых дефектов.</li>
-<li>Update this Test Summary Report with the final execution statistics and conclusions. — Обновить данный итоговый отчёт статистикой выполнения и окончательными выводами.</li>
+<li>Maintain and update the testing documentation when website functionality changes. — Поддерживать и обновлять тестовую документацию при изменении функциональности сайта.</li>
+<li>Perform regression testing after future website updates. — Проводить регрессионное тестирование после будущих обновлений сайта.</li>
+<li>Expand test coverage with additional positive, negative and boundary test cases. — Расширять покрытие дополнительными позитивными, негативными и граничными тест-кейсами.</li>
+<li>Continue testing API and database interactions where applicable. — Продолжить тестирование взаимодействия API и базы данных там, где это применимо.</li>
+<li>Record and verify any new defects discovered during future testing. — Регистрировать и проверять новые дефекты, обнаруженные при последующем тестировании.</li>
 </ol>
 
 <hr>
@@ -250,6 +263,6 @@
 
 <p>Manual Testing — Ручное тестирование | Test Documentation — Тестовая документация</p>
 
-<img src="https://img.shields.io/badge/DOCUMENT-TEST_SUMMARY_REPORT-blue?style=for-the-badge">
+<img src="https://img.shields.io/badge/RESULT-38_OF_38_PASSED-brightgreen?style=for-the-badge">
 
 </div>
