@@ -24,7 +24,6 @@
 <tr><td><strong>Module — Модуль</strong></td><td>Shopping Cart — Корзина покупок</td></tr>
 <tr><td><strong>Test Type — Тип тестирования</strong></td><td>Functional Testing — Функциональное тестирование</td></tr>
 <tr><td><strong>Priority — Приоритет</strong></td><td>High — Высокий</td></tr>
-<tr><td><strong>Severity — Серьёзность</strong></td><td>N/A — Дефекты не обнаружены</td></tr>
 <tr><td><strong>Test Status — Статус теста</strong></td><td>PASS — Пройден</td></tr>
 </table>
 
