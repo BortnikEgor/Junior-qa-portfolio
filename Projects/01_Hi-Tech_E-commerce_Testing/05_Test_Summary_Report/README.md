@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 <h1>📊 TEST SUMMARY REPORT</h1>
 <h2>HI-TECH E-COMMERCE TESTING PROJECT</h2>
@@ -23,11 +23,13 @@
 <tr><td><b>Application — Приложение</b></td><td>Hi-Tech Online Store — Интернет-магазин Hi-Tech</td></tr>
 <tr><td><b>Website — Веб-сайт</b></td><td><a href="https://hi-tech.md/">https://hi-tech.md/</a></td></tr>
 <tr><td><b>Report Version — Версия отчёта</b></td><td>1.0</td></tr>
-<tr><td><b>Report Date — Дата отчёта</b></td><td>22 November 2026</td></tr>
+<tr><td><b>Report Date — Дата отчёта</b></td><td>29 November 2026</td></tr>
 <tr><td><b>Testing Type — Тип тестирования</b></td><td>Manual Testing — Ручное тестирование</td></tr>
 <tr><td><b>Testing Status — Статус тестирования</b></td><td>Not Executed — Не выполнено</td></tr>
 <tr><td><b>Report Status — Статус отчёта</b></td><td>Preliminary — Предварительный</td></tr>
 </table>
+
+<hr>
 
 <h2>🎯 02. EXECUTIVE SUMMARY — КРАТКИЕ ИТОГИ</h2>
 
@@ -39,15 +41,17 @@
 
 <p>Подготовка проекта включает план тестирования, тестовые сценарии, тест-кейсы и демонстрационные отчёты об ошибках.</p>
 
-<p><strong>Important — Важно:</strong> Test Case execution has not been performed. Therefore, no actual Pass or Fail results have been recorded, and no confirmed defects have been identified within this project.</p>
+<p><strong>Important — Важно:</strong> Test Case execution has not been completed. Therefore, no final Pass or Fail statistics have been recorded, and no confirmed defects have been identified within this project.</p>
 
-<p>Выполнение тест-кейсов ещё не проводилось. Поэтому фактические результаты Pass или Fail не зафиксированы, а подтверждённые дефекты в рамках этого проекта не выявлены.</p>
+<p>Выполнение тест-кейсов ещё не завершено. Поэтому итоговая статистика Pass или Fail не сформирована, а подтверждённые дефекты в рамках проекта не зарегистрированы.</p>
+
+<hr>
 
 <h2>🔍 03. TEST SCOPE — ОБЪЁМ ТЕСТИРОВАНИЯ</h2>
 
-<p>The planned testing scope covers the following functional areas of the website:</p>
+<p>The planned testing scope covers 9 functional areas of the website and includes 38 test cases.</p>
 
-<p>Запланированный объём тестирования охватывает следующие функциональные области сайта:</p>
+<p>Запланированный объём тестирования охватывает 9 функциональных областей сайта и включает 38 тест-кейсов.</p>
 
 <table>
 <tr>
@@ -59,7 +63,7 @@
 <tr><td align="center">01</td><td>Homepage and Navigation — Главная страница и навигация</td><td align="center">2</td><td align="center">Not Executed</td></tr>
 <tr><td align="center">02</td><td>Product Catalog — Каталог товаров</td><td align="center">5</td><td align="center">Not Executed</td></tr>
 <tr><td align="center">03</td><td>Product Search — Поиск товаров</td><td align="center">3</td><td align="center">Not Executed</td></tr>
-<tr><td align="center">04</td><td>Product Details — Карточка товара</td><td align="center">4</td><td align="center">Not Executed</td></tr>
+<tr><td align="center">04</td><td>Product Details — Информация о товаре</td><td align="center">4</td><td align="center">Not Executed</td></tr>
 <tr><td align="center">05</td><td>Shopping Cart — Корзина</td><td align="center">8</td><td align="center">Not Executed</td></tr>
 <tr><td align="center">06</td><td>User Account — Учётная запись пользователя</td><td align="center">5</td><td align="center">Not Executed</td></tr>
 <tr><td align="center">07</td><td>Checkout — Оформление заказа</td><td align="center">5</td><td align="center">Not Executed</td></tr>
@@ -73,6 +77,8 @@
 </table>
 
 <p><em>Note — Примечание: the listed areas represent the planned test scope. Availability of individual functions and user flows must be confirmed during actual testing. — Перечисленные области представляют запланированный объём тестирования. Наличие отдельных функций и пользовательских процессов необходимо подтвердить при фактическом тестировании.</em></p>
+
+<hr>
 
 <h2>🧪 04. TEST ARTIFACTS — ТЕСТОВЫЕ АРТЕФАКТЫ</h2>
 
@@ -93,7 +99,7 @@
 </tr>
 <tr>
 <td>Test Scenarios — Тестовые сценарии</td>
-<td>46 high-level testing scenarios. — 46 высокоуровневых тестовых сценариев.</td>
+<td>38 high-level testing scenarios. — 38 высокоуровневых тестовых сценариев.</td>
 <td>Prepared — Подготовлены</td>
 </tr>
 <tr>
@@ -108,11 +114,13 @@
 </tr>
 </table>
 
+<hr>
+
 <h2>📈 05. TEST EXECUTION SUMMARY — СВОДКА ВЫПОЛНЕНИЯ ТЕСТОВ</h2>
 
-<p>Test execution has not started. All 38 test cases are currently marked as Not Executed.</p>
+<p>Test execution has not been completed. The current execution statistics have not been finalized.</p>
 
-<p>Выполнение тестирования не началось. Все 38 тест-кейсов в настоящее время имеют статус Not Executed — Не выполнен.</p>
+<p>Выполнение тестирования ещё не завершено. Текущая статистика выполнения пока не сформирована.</p>
 
 <table>
 <tr>
@@ -128,11 +136,13 @@
 <tr><td><b>Execution Progress — Прогресс выполнения</b></td><td align="center"><b>0%</b></td></tr>
 </table>
 
+<hr>
+
 <h2>🐞 06. DEFECT SUMMARY — СВОДКА ПО ДЕФЕКТАМ</h2>
 
-<p>No confirmed defects have been recorded because actual test execution has not been performed.</p>
+<p>No confirmed defects have been recorded because actual test execution has not been completed.</p>
 
-<p>Подтверждённые дефекты не зарегистрированы, поскольку фактическое выполнение тестирования не проводилось.</p>
+<p>Подтверждённые дефекты не зарегистрированы, поскольку фактическое выполнение тестирования ещё не завершено.</p>
 
 <table>
 <tr>
@@ -142,10 +152,10 @@
 <tr><td>Confirmed Defects — Подтверждённые дефекты</td><td align="center">0</td></tr>
 <tr><td>Reproduced Defects — Воспроизведённые дефекты</td><td align="center">0</td></tr>
 <tr><td>Hypothetical Examples — Гипотетические примеры</td><td align="center">3</td></tr>
-<tr><td>Verified Bug Reports — Подтверждённые отчёты об ошибках</td><td align="center">0</td></tr>
+<tr><td>Verified Bug Reports — Проверенные отчёты об ошибках</td><td align="center">0</td></tr>
 </table>
 
-<p><strong>Illustrative Bug Reports — Демонстрационные отчёты:</strong></p>
+<p><strong>Illustrative Bug Reports — Демонстрационные отчёты об ошибках:</strong></p>
 
 <ol>
 <li><b>BR-001 — Product Sorting Does Not Apply Selected Price Order.</b><br>Выбранная сортировка товаров по цене не применяется.</li>
@@ -155,17 +165,22 @@
 
 <p><em>All three reports are hypothetical examples created for demonstrating Bug Report documentation skills. They are not confirmed defects of the Hi-Tech website and must not be counted as actual bugs. — Все три отчёта являются гипотетическими примерами, созданными для демонстрации навыков оформления документации об ошибках. Это не подтверждённые дефекты сайта Hi-Tech, и их нельзя учитывать как реальные найденные ошибки.</em></p>
 
+<hr>
+
 <h2>💻 07. TEST ENVIRONMENT — ТЕСТОВОЕ ОКРУЖЕНИЕ</h2>
 
 <table>
-<tr><td width="35%"><b>Website — Веб-сайт</b></td><td><a href="https://hi-tech.md/">https://hi-tech.md/</a></td></tr>
-<tr><td><b>Operating System — Операционная система</b></td><td>To be specified — Уточнить при выполнении</td></tr>
-<tr><td><b>Browser — Браузер</b></td><td>To be specified — Уточнить при выполнении</td></tr>
-<tr><td><b>Browser Version — Версия браузера</b></td><td>To be specified — Уточнить при выполнении</td></tr>
-<tr><td><b>Device — Устройство</b></td><td>To be specified — Уточнить при выполнении</td></tr>
-<tr><td><b>Screen Resolution — Разрешение экрана</b></td><td>To be specified — Уточнить при выполнении</td></tr>
-<tr><td><b>Test Execution Date — Дата выполнения тестирования</b></td><td>Not performed — Не проводилось</td></tr>
+<tr><td width="35%"><b>Application — Приложение</b></td><td>Hi-Tech E-commerce Website</td></tr>
+<tr><td><b>Website — Веб-сайт</b></td><td><a href="https://hi-tech.md/">https://hi-tech.md/</a></td></tr>
+<tr><td><b>Operating System — Операционная система</b></td><td>macOS</td></tr>
+<tr><td><b>Browser — Браузер</b></td><td>Google Chrome</td></tr>
+<tr><td><b>Browser Version — Версия браузера</b></td><td>Not Recorded — Не зафиксирована</td></tr>
+<tr><td><b>Device — Устройство</b></td><td>Desktop — Настольное устройство</td></tr>
+<tr><td><b>Screen Resolution — Разрешение экрана</b></td><td>Not Recorded — Не зафиксировано</td></tr>
+<tr><td><b>Test Execution Date — Дата выполнения тестирования</b></td><td>Not Performed — Не проводилось</td></tr>
 </table>
+
+<hr>
 
 <h2>⚠️ 08. TESTING LIMITATIONS — ОГРАНИЧЕНИЯ ТЕСТИРОВАНИЯ</h2>
 
@@ -174,12 +189,14 @@
 <p>К текущему состоянию проекта относятся следующие ограничения:</p>
 
 <ol>
-<li>Actual test execution has not been performed. — Фактическое выполнение тестов не проводилось.</li>
+<li>Actual test execution has not been completed. — Фактическое выполнение тестов ещё не завершено.</li>
 <li>The availability of registration, authentication, checkout and payment functionality has not been fully verified. — Доступность регистрации, авторизации, оформления заказа и оплаты не была полностью проверена.</li>
 <li>No real test account or payment transaction has been used. — Реальная тестовая учётная запись и платёжная операция не использовались.</li>
 <li>No actual screenshots or other evidence of defects have been collected. — Реальные скриншоты и другие доказательства дефектов не собирались.</li>
 <li>The hypothetical Bug Reports are excluded from the confirmed defect count. — Гипотетические отчёты об ошибках не включены в количество подтверждённых дефектов.</li>
 </ol>
+
+<hr>
 
 <h2>📝 09. CONCLUSION — ЗАКЛЮЧЕНИЕ</h2>
 
@@ -187,15 +204,17 @@
 
 <p>Документация проекта подготовлена для демонстрации организации ручного тестирования интернет-магазина.</p>
 
-<p>However, testing has not yet been executed. Therefore, the current results are insufficient to evaluate the actual quality, functional stability or release readiness of the Hi-Tech website.</p>
+<p>However, testing has not yet been completed. Therefore, the current results are insufficient to evaluate the actual quality, functional stability or release readiness of the Hi-Tech website.</p>
 
-<p>Однако тестирование ещё не выполнялось. Поэтому текущих результатов недостаточно для оценки фактического качества, функциональной стабильности или готовности сайта Hi-Tech к выпуску.</p>
+<p>Однако тестирование ещё не завершено. Поэтому текущих результатов недостаточно для оценки фактического качества, функциональной стабильности или готовности сайта Hi-Tech к выпуску.</p>
 
 <p><strong>Final Testing Conclusion — Итоговый вывод:</strong></p>
 
-<p>Testing not performed. Final assessment pending actual test execution.</p>
+<p>Testing is not completed. Final assessment is pending completion of the planned test cases.</p>
 
-<p>Тестирование не проводилось. Итоговая оценка будет подготовлена после фактического выполнения тест-кейсов.</p>
+<p>Тестирование не завершено. Итоговая оценка будет подготовлена после выполнения запланированных тест-кейсов.</p>
+
+<hr>
 
 <h2>🚀 10. NEXT STEPS — СЛЕДУЮЩИЕ ЭТАПЫ</h2>
 
@@ -207,6 +226,8 @@
 <li>Create Bug Reports only for defects that are actually reproduced. — Создавать отчёты об ошибках только для реально воспроизведённых дефектов.</li>
 <li>Update this Test Summary Report with the final execution statistics and conclusions. — Обновить данный итоговый отчёт статистикой выполнения и окончательными выводами.</li>
 </ol>
+
+<hr>
 
 <h2>📚 11. RELATED PROJECT DOCUMENTATION — СВЯЗАННАЯ ДОКУМЕНТАЦИЯ ПРОЕКТА</h2>
 
@@ -228,5 +249,7 @@
 <p>Junior QA Engineer Portfolio</p>
 
 <p>Manual Testing — Ручное тестирование | Test Documentation — Тестовая документация</p>
+
+<img src="https://img.shields.io/badge/DOCUMENT-TEST_SUMMARY_REPORT-blue?style=for-the-badge">
 
 </div>
