@@ -112,7 +112,7 @@
 
 <ul>
 <li>Open successfully at the specified URL. — Успешно открываться по указанному адресу.</li>
-<li>Load without a critical browser or connection error. — Загружаться без критических ошибок браузера или соединения.</li>
+<li>Load without a critical browser or connection error. — Загружаться без ошибок браузера или соединения.</li>
 <li>Display the main website content. — Отображать основное содержимое сайта.</li>
 <li>Remain accessible for further user interaction. — Оставаться доступной для дальнейшего взаимодействия с пользователем.</li>
 </ul>
@@ -123,7 +123,7 @@
 
 <p>The Hi-Tech homepage opened successfully. The page finished loading, and its main content was displayed correctly. No critical loading or connection errors were observed during the test execution.</p>
 
-<p>Главная страница сайта Hi-Tech успешно открылась. Загрузка страницы завершилась, основное содержимое отобразилось корректно. Во время выполнения теста критических ошибок загрузки или соединения не обнаружено.</p>
+<p>Главная страница сайта Hi-Tech успешно открылась. Загрузка страницы завершилась, основное содержимое отобразилось корректно. Во время выполнения теста ошибок загрузки или соединения не обнаружено.</p>
 
 <p>All test steps were completed successfully. The actual result matched the expected result.</p>
 
