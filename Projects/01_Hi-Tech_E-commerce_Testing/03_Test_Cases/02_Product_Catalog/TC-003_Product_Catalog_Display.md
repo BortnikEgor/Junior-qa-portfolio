@@ -116,7 +116,7 @@
 <li>Display product cards with their available information. — Отображать карточки товаров с доступной информацией.</li>
 <li>Allow the user to browse the product list. — Позволять пользователю просматривать список товаров.</li>
 <li>Remain accessible during page scrolling. — Оставаться доступным при прокрутке страницы.</li>
-<li>Display content without critical visual or loading errors. — Отображать содержимое без критических визуальных ошибок или ошибок загрузки.</li>
+<li>Display content without critical visual or loading errors. — Отображать содержимое без визуальных ошибок или ошибок загрузки.</li>
 </ul>
 
 <h2>📝 08. ACTUAL RESULT — ФАКТИЧЕСКИЙ РЕЗУЛЬТАТ</h2>
@@ -125,7 +125,7 @@
 
 <p>The product catalog opened successfully. Available products were displayed correctly. Product cards contained the available product information. Scrolling through the catalog worked as expected, and the catalog content remained accessible. No critical display or loading errors were observed during test execution.</p>
 
-<p>Каталог товаров успешно открылся. Доступные товары отображались корректно. Карточки товаров содержали доступную информацию о товарах. Прокрутка каталога работала ожидаемым образом, содержимое оставалось доступным. Критических ошибок отображения или загрузки во время тестирования не обнаружено.</p>
+<p>Каталог товаров успешно открылся. Доступные товары отображались корректно. Карточки товаров содержали доступную информацию о товарах. Прокрутка каталога работала ожидаемым образом, содержимое оставалось доступным. Ошибок отображения или загрузки во время тестирования не обнаружено.</p>
 
 <p>All test steps were completed successfully. The actual result matched the expected result.</p>
 
