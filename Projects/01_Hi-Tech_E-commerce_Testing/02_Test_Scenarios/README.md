@@ -8,7 +8,7 @@
 
 <img src="https://img.shields.io/badge/Project-Hi--Tech-blue?style=for-the-badge">
 <img src="https://img.shields.io/badge/Document-Test_Scenarios-purple?style=for-the-badge">
-<img src="https://img.shields.io/badge/Scenarios-46-green?style=for-the-badge">
+<img src="https://img.shields.io/badge/Scenarios-38-green?style=for-the-badge">
 
 </div>
 
@@ -26,7 +26,7 @@
 <tr><td><strong>Document — Документ</strong></td><td>Test Scenarios — Сценарии тестирования</td></tr>
 <tr><td><strong>Testing Type — Тип тестирования</strong></td><td>Manual Testing — Ручное тестирование</td></tr>
 <tr><td><strong>Testing Level — Уровень тестирования</strong></td><td>Junior QA Practice Project — Практический проект Junior QA</td></tr>
-<tr><td><strong>Scenario Count — Количество сценариев</strong></td><td>46</td></tr>
+<tr><td><strong>Scenario Count — Количество сценариев</strong></td><td>38</td></tr>
 </tbody>
 </table>
 
@@ -45,11 +45,8 @@
 <tr><th>ID</th><th>Test Scenario — Сценарий тестирования</th><th>Description — Описание</th></tr>
 </thead>
 <tbody>
-<tr><td>TS-001</td><td>Homepage Loading — Загрузка главной страницы</td><td>Проверка загрузки главной страницы</td></tr>
+<tr><td>TS-001</td><td>Homepage Loading — Загрузка главной страницы</td><td>Проверка загрузки главной страницы сайта</td></tr>
 <tr><td>TS-002</td><td>Main Navigation — Основная навигация</td><td>Проверка переходов по основным разделам сайта</td></tr>
-<tr><td>TS-003</td><td>Category Navigation — Навигация по категориям</td><td>Проверка перехода в категории товаров</td></tr>
-<tr><td>TS-004</td><td>Header Elements — Элементы шапки сайта</td><td>Проверка элементов верхней части сайта</td></tr>
-<tr><td>TS-005</td><td>Footer Navigation — Навигация в подвале сайта</td><td>Проверка ссылок и разделов нижней части сайта</td></tr>
 </tbody>
 </table>
 
@@ -62,11 +59,11 @@
 <tr><th>ID</th><th>Test Scenario — Сценарий тестирования</th><th>Description — Описание</th></tr>
 </thead>
 <tbody>
-<tr><td>TS-006</td><td>Product Catalog Display — Отображение каталога товаров</td><td>Проверка отображения каталога</td></tr>
-<tr><td>TS-007</td><td>Product Category Display — Отображение категории товаров</td><td>Проверка отображения товаров в выбранной категории</td></tr>
-<tr><td>TS-008</td><td>Product Availability — Наличие товара</td><td>Проверка отображения информации о наличии</td></tr>
-<tr><td>TS-009</td><td>Product Sorting — Сортировка товаров</td><td>Проверка сортировки товаров</td></tr>
-<tr><td>TS-010</td><td>Product Filtering — Фильтрация товаров</td><td>Проверка применения фильтров</td></tr>
+<tr><td>TS-003</td><td>Product Catalog Display — Отображение каталога товаров</td><td>Проверка отображения каталога товаров</td></tr>
+<tr><td>TS-004</td><td>Product Categories Navigation — Навигация по категориям товаров</td><td>Проверка переходов между категориями товаров</td></tr>
+<tr><td>TS-005</td><td>Product Sorting — Сортировка товаров</td><td>Проверка сортировки товаров в каталоге</td></tr>
+<tr><td>TS-006</td><td>Product Price Display — Отображение цен товаров</td><td>Проверка корректности отображения цен</td></tr>
+<tr><td>TS-007</td><td>Product Card Information — Информация в карточке товара</td><td>Проверка отображения основной информации в карточках товаров</td></tr>
 </tbody>
 </table>
 
@@ -79,11 +76,9 @@
 <tr><th>ID</th><th>Test Scenario — Сценарий тестирования</th><th>Description — Описание</th></tr>
 </thead>
 <tbody>
-<tr><td>TS-011</td><td>Search by Product Name — Поиск по названию товара</td><td>Проверка поиска товара по названию</td></tr>
-<tr><td>TS-012</td><td>Search by Partial Name — Поиск по части названия</td><td>Проверка поиска по частичному совпадению названия</td></tr>
-<tr><td>TS-013</td><td>Search with No Results — Поиск без результатов</td><td>Проверка поиска несуществующего товара</td></tr>
-<tr><td>TS-014</td><td>Search with Invalid Input — Поиск с некорректными данными</td><td>Проверка поиска с некорректным вводом</td></tr>
-<tr><td>TS-015</td><td>Search Results Navigation — Переход из результатов поиска</td><td>Проверка перехода от результатов поиска к странице товара</td></tr>
+<tr><td>TS-008</td><td>Product Search — Поиск товаров</td><td>Проверка поиска товаров по названию</td></tr>
+<tr><td>TS-009</td><td>Search No Results — Поиск без результатов</td><td>Проверка поведения поиска при отсутствии совпадений</td></tr>
+<tr><td>TS-010</td><td>Product Search Partial Name — Поиск по части названия товара</td><td>Проверка поиска по частичному совпадению названия</td></tr>
 </tbody>
 </table>
 
@@ -96,11 +91,10 @@
 <tr><th>ID</th><th>Test Scenario — Сценарий тестирования</th><th>Description — Описание</th></tr>
 </thead>
 <tbody>
-<tr><td>TS-016</td><td>Product Information Display — Отображение информации о товаре</td><td>Проверка информации о товаре</td></tr>
-<tr><td>TS-017</td><td>Product Price Display — Отображение цены товара</td><td>Проверка отображения цены</td></tr>
-<tr><td>TS-018</td><td>Product Images — Изображения товара</td><td>Проверка отображения изображений товара</td></tr>
-<tr><td>TS-019</td><td>Product Description — Описание товара</td><td>Проверка описания и характеристик товара</td></tr>
-<tr><td>TS-020</td><td>Product Availability Information — Информация о наличии товара</td><td>Проверка информации о доступности товара</td></tr>
+<tr><td>TS-011</td><td>Product Details Page — Страница товара</td><td>Проверка открытия и отображения страницы товара</td></tr>
+<tr><td>TS-012</td><td>Product Image Display — Отображение изображения товара</td><td>Проверка отображения изображений товара</td></tr>
+<tr><td>TS-013</td><td>Product Description Display — Отображение описания товара</td><td>Проверка отображения описания и характеристик товара</td></tr>
+<tr><td>TS-014</td><td>Product Availability Information — Информация о наличии товара</td><td>Проверка отображения информации о наличии товара</td></tr>
 </tbody>
 </table>
 
@@ -113,12 +107,14 @@
 <tr><th>ID</th><th>Test Scenario — Сценарий тестирования</th><th>Description — Описание</th></tr>
 </thead>
 <tbody>
-<tr><td>TS-021</td><td>Add Product to Cart — Добавление товара в корзину</td><td>Проверка добавления товара в корзину</td></tr>
-<tr><td>TS-022</td><td>Add Multiple Products — Добавление нескольких товаров</td><td>Проверка добавления нескольких товаров в корзину</td></tr>
-<tr><td>TS-023</td><td>Change Product Quantity — Изменение количества товара</td><td>Проверка изменения количества товара в корзине</td></tr>
-<tr><td>TS-024</td><td>Remove Product from Cart — Удаление товара из корзины</td><td>Проверка удаления товара из корзины</td></tr>
-<tr><td>TS-025</td><td>Cart Total Calculation — Расчёт общей стоимости корзины</td><td>Проверка расчёта общей стоимости товаров</td></tr>
-<tr><td>TS-026</td><td>Cart Persistence — Сохранение содержимого корзины</td><td>Проверка сохранения корзины при переходах и обновлении страницы</td></tr>
+<tr><td>TS-015</td><td>Add Product To Cart — Добавление товара в корзину</td><td>Проверка добавления товара в корзину</td></tr>
+<tr><td>TS-016</td><td>Add Multiple Products To Cart — Добавление нескольких товаров в корзину</td><td>Проверка добавления нескольких товаров в корзину</td></tr>
+<tr><td>TS-017</td><td>Shopping Cart Content — Содержимое корзины</td><td>Проверка отображения товаров и информации в корзине</td></tr>
+<tr><td>TS-018</td><td>Change Product Quantity In Cart — Изменение количества товара в корзине</td><td>Проверка изменения количества выбранного товара</td></tr>
+<tr><td>TS-019</td><td>Remove Product From Cart — Удаление товара из корзины</td><td>Проверка удаления товара из корзины</td></tr>
+<tr><td>TS-020</td><td>Shopping Cart Total Calculation — Расчёт общей стоимости корзины</td><td>Проверка расчёта итоговой стоимости товаров</td></tr>
+<tr><td>TS-021</td><td>Shopping Cart Persistence — Сохранение содержимого корзины</td><td>Проверка сохранения товаров в корзине после обновления страницы и переходов</td></tr>
+<tr><td>TS-022</td><td>Empty Shopping Cart — Пустая корзина</td><td>Проверка отображения корзины без товаров</td></tr>
 </tbody>
 </table>
 
@@ -131,12 +127,11 @@
 <tr><th>ID</th><th>Test Scenario — Сценарий тестирования</th><th>Description — Описание</th></tr>
 </thead>
 <tbody>
-<tr><td>TS-027</td><td>User Registration — Регистрация пользователя</td><td>Проверка регистрации нового пользователя</td></tr>
-<tr><td>TS-028</td><td>Registration Validation — Валидация регистрации</td><td>Проверка валидации регистрационных данных</td></tr>
-<tr><td>TS-029</td><td>User Login — Авторизация пользователя</td><td>Проверка входа в учётную запись</td></tr>
-<tr><td>TS-030</td><td>Login with Invalid Credentials — Вход с некорректными данными</td><td>Проверка авторизации с некорректными учётными данными</td></tr>
-<tr><td>TS-031</td><td>User Logout — Выход пользователя</td><td>Проверка выхода из учётной записи</td></tr>
-<tr><td>TS-032</td><td>Password Recovery — Восстановление пароля</td><td>Проверка процесса восстановления пароля</td></tr>
+<tr><td>TS-023</td><td>User Registration Page — Страница регистрации пользователя</td><td>Проверка открытия страницы регистрации</td></tr>
+<tr><td>TS-024</td><td>User Registration Valid Data — Регистрация с корректными данными</td><td>Проверка регистрации пользователя с корректными данными</td></tr>
+<tr><td>TS-025</td><td>User Login Valid Credentials — Вход с корректными учётными данными</td><td>Проверка авторизации пользователя с корректными данными</td></tr>
+<tr><td>TS-026</td><td>User Login Invalid Credentials — Вход с некорректными учётными данными</td><td>Проверка реакции системы на некорректные данные авторизации</td></tr>
+<tr><td>TS-027</td><td>User Logout — Выход пользователя</td><td>Проверка выхода из учётной записи</td></tr>
 </tbody>
 </table>
 
@@ -149,12 +144,11 @@
 <tr><th>ID</th><th>Test Scenario — Сценарий тестирования</th><th>Description — Описание</th></tr>
 </thead>
 <tbody>
-<tr><td>TS-033</td><td>Checkout Navigation — Переход к оформлению заказа</td><td>Проверка перехода к оформлению заказа</td></tr>
-<tr><td>TS-034</td><td>Customer Information — Информация о покупателе</td><td>Проверка ввода данных покупателя</td></tr>
-<tr><td>TS-035</td><td>Delivery Information — Информация о доставке</td><td>Проверка выбора способа и заполнения данных доставки</td></tr>
-<tr><td>TS-036</td><td>Order Review — Проверка заказа</td><td>Проверка информации перед подтверждением заказа</td></tr>
-<tr><td>TS-037</td><td>Order Creation — Создание заказа</td><td>Проверка создания заказа</td></tr>
-<tr><td>TS-038</td><td>Order Confirmation — Подтверждение заказа</td><td>Проверка отображения подтверждения заказа</td></tr>
+<tr><td>TS-028</td><td>Checkout Page Access — Доступ к странице оформления заказа</td><td>Проверка перехода и открытия страницы оформления заказа</td></tr>
+<tr><td>TS-029</td><td>Checkout Required Fields Validation — Проверка обязательных полей оформления заказа</td><td>Проверка валидации обязательных полей</td></tr>
+<tr><td>TS-030</td><td>Checkout Contact Information — Контактная информация при оформлении заказа</td><td>Проверка ввода и отображения контактных данных покупателя</td></tr>
+<tr><td>TS-031</td><td>Delivery Method Selection — Выбор способа доставки</td><td>Проверка выбора доступного способа доставки</td></tr>
+<tr><td>TS-032</td><td>Order Summary Verification — Проверка сводной информации о заказе</td><td>Проверка состава заказа и итоговой информации перед подтверждением</td></tr>
 </tbody>
 </table>
 
@@ -167,10 +161,9 @@
 <tr><th>ID</th><th>Test Scenario — Сценарий тестирования</th><th>Description — Описание</th></tr>
 </thead>
 <tbody>
-<tr><td>TS-039</td><td>Available Payment Methods — Доступные способы оплаты</td><td>Проверка отображения доступных способов оплаты</td></tr>
-<tr><td>TS-040</td><td>Payment Method Selection — Выбор способа оплаты</td><td>Проверка выбора способа оплаты</td></tr>
-<tr><td>TS-041</td><td>Payment Validation — Валидация оплаты</td><td>Проверка обработки данных оплаты</td></tr>
-<tr><td>TS-042</td><td>Payment Result — Результат оплаты</td><td>Проверка результата выполнения оплаты</td></tr>
+<tr><td>TS-033</td><td>Payment Method Display — Отображение способов оплаты</td><td>Проверка отображения доступных способов оплаты</td></tr>
+<tr><td>TS-034</td><td>Payment Method Selection — Выбор способа оплаты</td><td>Проверка выбора способа оплаты</td></tr>
+<tr><td>TS-035</td><td>Payment Form Validation — Валидация платёжной формы</td><td>Проверка обработки и валидации данных платёжной формы</td></tr>
 </tbody>
 </table>
 
@@ -183,10 +176,9 @@
 <tr><th>ID</th><th>Test Scenario — Сценарий тестирования</th><th>Description — Описание</th></tr>
 </thead>
 <tbody>
-<tr><td>TS-043</td><td>UI Elements Display — Отображение элементов интерфейса</td><td>Проверка отображения элементов пользовательского интерфейса</td></tr>
-<tr><td>TS-044</td><td>Responsive Layout — Адаптивная структура интерфейса</td><td>Проверка адаптивности интерфейса</td></tr>
-<tr><td>TS-045</td><td>Interactive Elements — Интерактивные элементы</td><td>Проверка кнопок, ссылок и других интерактивных элементов</td></tr>
-<tr><td>TS-046</td><td>Error Messages Display — Отображение сообщений об ошибках</td><td>Проверка отображения сообщений об ошибках</td></tr>
+<tr><td>TS-036</td><td>Homepage UI Elements Display — Отображение элементов главной страницы</td><td>Проверка отображения элементов пользовательского интерфейса главной страницы</td></tr>
+<tr><td>TS-037</td><td>Website Layout And Alignment — Структура и выравнивание элементов сайта</td><td>Проверка расположения и выравнивания элементов сайта</td></tr>
+<tr><td>TS-038</td><td>Website Responsive Display — Адаптивное отображение сайта</td><td>Проверка отображения сайта на разных размерах экрана</td></tr>
 </tbody>
 </table>
 
@@ -199,16 +191,16 @@
 <tr><th>Testing Area — Область тестирования</th><th>Number of Scenarios — Количество сценариев</th></tr>
 </thead>
 <tbody>
-<tr><td>Homepage and Navigation — Главная страница и навигация</td><td>5</td></tr>
+<tr><td>Homepage and Navigation — Главная страница и навигация</td><td>2</td></tr>
 <tr><td>Product Catalog — Каталог товаров</td><td>5</td></tr>
-<tr><td>Product Search — Поиск товаров</td><td>5</td></tr>
-<tr><td>Product Details — Информация о товаре</td><td>5</td></tr>
-<tr><td>Shopping Cart — Корзина покупок</td><td>6</td></tr>
-<tr><td>User Account — Учётная запись пользователя</td><td>6</td></tr>
-<tr><td>Checkout — Оформление заказа</td><td>6</td></tr>
-<tr><td>Payment — Оплата</td><td>4</td></tr>
-<tr><td>User Interface — Пользовательский интерфейс</td><td>4</td></tr>
-<tr><td><strong>TOTAL — ВСЕГО</strong></td><td><strong>46</strong></td></tr>
+<tr><td>Product Search — Поиск товаров</td><td>3</td></tr>
+<tr><td>Product Details — Информация о товаре</td><td>4</td></tr>
+<tr><td>Shopping Cart — Корзина покупок</td><td>8</td></tr>
+<tr><td>User Account — Учётная запись пользователя</td><td>5</td></tr>
+<tr><td>Checkout — Оформление заказа</td><td>5</td></tr>
+<tr><td>Payment — Оплата</td><td>3</td></tr>
+<tr><td>User Interface — Пользовательский интерфейс</td><td>3</td></tr>
+<tr><td><strong>TOTAL — ВСЕГО</strong></td><td><strong>38</strong></td></tr>
 </tbody>
 </table>
 
@@ -218,9 +210,9 @@
 
 <ul>
 <li>Scenarios describe high-level functionality and do not contain detailed execution steps — Сценарии описывают функциональность на высоком уровне и не содержат подробных шагов выполнения.</li>
-<li>Detailed test steps and expected results will be documented in separate Test Cases — Подробные шаги и ожидаемые результаты будут оформлены в отдельных тест-кейсах.</li>
+<li>Detailed test steps and expected results are documented in separate Test Cases — Подробные шаги и ожидаемые результаты представлены в отдельных тест-кейсах.</li>
 <li>Scenarios related to unavailable functionality will be reviewed and adjusted — Сценарии, связанные с недоступной функциональностью, будут пересмотрены и скорректированы.</li>
-<li>Actual test execution results will be recorded in the corresponding test documentation — Фактические результаты выполнения проверок будут зафиксированы в соответствующей тестовой документации.</li>
+<li>Actual test execution results are recorded in the corresponding test documentation — Фактические результаты выполнения проверок фиксируются в соответствующей тестовой документации.</li>
 </ul>
 
 <hr>
@@ -236,6 +228,6 @@
 <p>Manual Testing — Ручное тестирование | Functional Testing — Функциональное тестирование</p>
 
 <img src="https://img.shields.io/badge/DOCUMENT-TEST_SCENARIOS-blue?style=for-the-badge">
-<img src="https://img.shields.io/badge/TOTAL-46_SCENARIOS-green?style=for-the-badge">
+<img src="https://img.shields.io/badge/TOTAL-38_SCENARIOS-green?style=for-the-badge">
 
 </div>
