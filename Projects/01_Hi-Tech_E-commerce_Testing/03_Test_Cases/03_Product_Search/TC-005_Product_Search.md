@@ -21,7 +21,6 @@
 <tr><td><strong>Module — Модуль</strong></td><td>Search — Поиск</td></tr>
 <tr><td><strong>Test Type — Тип тестирования</strong></td><td>Functional Testing — Функциональное тестирование</td></tr>
 <tr><td><strong>Priority — Приоритет</strong></td><td>High — Высокий</td></tr>
-<tr><td><strong>Severity — Серьёзность дефекта</strong></td><td>N/A — Не применяется, поскольку дефекты не обнаружены</td></tr>
 <tr><td><strong>Test Status — Статус теста</strong></td><td>Pass — Пройден</td></tr>
 </table>
 
@@ -34,7 +33,7 @@
 
 <ol>
 <li>The Hi-Tech website is accessible — Сайт Hi-Tech доступен.</li>
-<li>The homepage or product catalog is opened — Открыта главная страница или каталог товаров.</li>
+<li>The homepage or product catalog is opened — Открыта главная страница.</li>
 <li>The search field is available — Доступно поле поиска.</li>
 <li>A product with a known name exists in the catalog — В каталоге имеется товар с известным названием.</li>
 </ol>
