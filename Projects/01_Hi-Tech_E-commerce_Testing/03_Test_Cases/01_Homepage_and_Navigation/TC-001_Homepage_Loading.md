@@ -24,7 +24,6 @@
 <tr><td><b>Module — Модуль</b></td><td>Homepage — Главная страница</td></tr>
 <tr><td><b>Test Type — Тип тестирования</b></td><td>Functional Testing — Функциональное тестирование</td></tr>
 <tr><td><b>Priority — Приоритет</b></td><td>High — Высокий</td></tr>
-<tr><td><b>Severity — Серьёзность</b></td><td>N/A — Не применяется, поскольку дефекты не обнаружены</td></tr>
 <tr><td><b>Test Status — Статус тест-кейса</b></td><td>Pass — Пройден</td></tr>
 </table>
 
