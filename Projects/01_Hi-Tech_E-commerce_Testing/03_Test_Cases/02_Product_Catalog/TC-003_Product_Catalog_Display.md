@@ -143,15 +143,6 @@
 <tr><td><b>Passed Steps — Успешные шаги</b></td><td>5/5</td></tr>
 </table>
 
-<p><strong>Available Statuses — Доступные статусы:</strong></p>
-
-<ul>
-<li><b>Pass</b> — Пройден.</li>
-<li><b>Fail</b> — Не пройден.</li>
-<li><b>Blocked</b> — Заблокирован.</li>
-<li><b>Not Executed</b> — Не выполнен.</li>
-</ul>
-
 <hr>
 
 <div align="center">
