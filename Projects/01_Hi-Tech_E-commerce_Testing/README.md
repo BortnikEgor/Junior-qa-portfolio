@@ -7,7 +7,7 @@
 <p><strong>Комплексное ручное тестирование интернет-магазина Hi-Tech</strong></p>
 
 <p>
-  <a href="https://hi-tech.md/">🌐 https://hi-tech.md/</a>
+<a href="https://hi-tech.md/">🌐 https://hi-tech.md/</a>
 </p>
 
 <img src="https://img.shields.io/badge/PROJECT-HI--TECH-blue?style=for-the-badge">
@@ -16,8 +16,8 @@
 <img src="https://img.shields.io/badge/PASS_RATE-100%25-brightgreen?style=for-the-badge">
 
 <p>
-  Manual Testing — Ручное тестирование |
-  Functional Testing — Функциональное тестирование
+Manual Testing — Ручное тестирование |
+Functional Testing — Функциональное тестирование
 </p>
 
 <p><strong>Junior QA Engineer Portfolio</strong></p>
@@ -59,7 +59,7 @@ interface elements.
 </tr>
 <tr>
 <td><b>Application — Приложение</b></td>
-<td>Hi-Tech Online Store</td>
+<td>Hi-Tech Online Store — Интернет-магазин Hi-Tech</td>
 </tr>
 <tr>
 <td><b>Website — Веб-сайт</b></td>
@@ -113,7 +113,7 @@ interface elements.
 
 <hr>
 
-<h2>🧪 03. TESTING SCOPE — ОБЪЁМ ТЕСТИРОВАНИЯ</h2>
+<h2>🔍 03. TESTING SCOPE — ОБЪЁМ ТЕСТИРОВАНИЯ</h2>
 
 <p>
 The testing process covered 9 functional modules and included 38 test cases.
@@ -153,47 +153,29 @@ The testing process covered 9 functional modules and included 38 test cases.
 <h2>📂 04. PROJECT STRUCTURE — СТРУКТУРА ПРОЕКТА</h2>
 
 <p>
-The project is organized into separate directories according to the testing
-documentation and activities.
+The project is organized into five main directories containing testing
+documentation and a final project report.
 </p>
 
 <p>
-Проект организован в отдельные папки в соответствии с тестовой документацией
-и выполняемыми задачами.
+Проект организован в пять основных папок, содержащих тестовую документацию
+и итоговый отчёт о тестировании.
 </p>
 
 <pre>
 01_Hi-Tech_E-commerce_Testing/
 │
-├── README.md
-│
 ├── 01_Test_Plan/
-│   └── README.md
 │
 ├── 02_Test_Scenarios/
-│   └── README.md
 │
 ├── 03_Test_Cases/
-│   ├── README.md
-│   │
-│   ├── 01_Homepage_and_Navigation/
-│   ├── 02_Product_Catalog/
-│   ├── 03_Product_Search/
-│   ├── 04_Product_Details/
-│   ├── 05_Shopping_Cart/
-│   ├── 06_User_Account/
-│   ├── 07_Checkout/
-│   ├── 08_Payment/
-│   └── 09_User_Interface/
 │
-├── 04_Test_Execution/
-│   └── README.md
+├── 04_Bug_Reports/
 │
-├── 05_Bug_Reports/
-│   └── README.md
+├── 05_Test_Summary_Report/
 │
-└── 06_Evidence/
-    └── README.md
+└── README.md
 </pre>
 
 <h3>Directory Description — Описание папок</h3>
@@ -205,33 +187,33 @@ documentation and activities.
 </tr>
 <tr>
 <td><b>01_Test_Plan</b></td>
-<td>Test Plan — План тестирования. Содержит цели, объём, подход, окружение и критерии тестирования.</td>
+<td>Test Plan — План тестирования. Содержит цели, объём, подход, тестовое окружение и критерии тестирования.</td>
 </tr>
 <tr>
 <td><b>02_Test_Scenarios</b></td>
-<td>Test Scenarios — Тестовые сценарии. Содержит 38 сценариев проверки функциональности сайта.</td>
+<td>Test Scenarios — Тестовые сценарии. Содержит 38 сценариев проверки функциональности интернет-магазина.</td>
 </tr>
 <tr>
 <td><b>03_Test_Cases</b></td>
 <td>Test Cases — Тест-кейсы. Содержит 38 подробных тест-кейсов, распределённых по 9 функциональным модулям.</td>
 </tr>
 <tr>
-<td><b>04_Test_Execution</b></td>
-<td>Test Execution — Выполнение тестирования. Содержит материалы и практические результаты выполнения проверок, включая работу с инструментами тестирования.</td>
+<td><b>04_Bug_Reports</b></td>
+<td>Bug Reports — Отчёты об ошибках. Содержит три демонстрационных гипотетических примера оформления дефектов.</td>
 </tr>
 <tr>
-<td><b>05_Bug_Reports</b></td>
-<td>Bug Reports — Отчёты об ошибках. Содержит демонстрационные примеры оформления дефектов.</td>
+<td><b>05_Test_Summary_Report</b></td>
+<td>Test Summary Report — Итоговый отчёт о тестировании. Содержит сводные результаты выполнения всех 38 тест-кейсов.</td>
 </tr>
 <tr>
-<td><b>06_Evidence</b></td>
-<td>Test Evidence — Доказательства тестирования. Предназначена для хранения скриншотов и других материалов, подтверждающих результаты проверок.</td>
+<td><b>README.md</b></td>
+<td>Project Overview — Обзор проекта. Главная страница с описанием проекта, его структуры, объёма и результатов тестирования.</td>
 </tr>
 </table>
 
 <hr>
 
-<h2>🔍 05. TESTING TYPES — ВИДЫ ТЕСТИРОВАНИЯ</h2>
+<h2>🧪 05. TESTING TYPES — ВИДЫ ТЕСТИРОВАНИЯ</h2>
 
 <table>
 <tr>
@@ -435,7 +417,6 @@ found during the execution of the 38 test cases.
 <li>Test Execution Results — Результаты выполнения тестов.</li>
 <li>Test Summary Report — Итоговый отчёт о тестировании.</li>
 <li>Bug Reports — Отчёты об ошибках.</li>
-<li>Test Evidence — Материалы, подтверждающие результаты тестирования.</li>
 </ul>
 
 <hr>
