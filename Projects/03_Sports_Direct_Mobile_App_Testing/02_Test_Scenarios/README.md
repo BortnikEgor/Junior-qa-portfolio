@@ -1,606 +1,281 @@
 <div align="center">
 
 <h1>🧪 TEST SCENARIOS</h1>
-<h2>SPORTS DIRECT MOBILE APPLICATION TESTING</h2>
+<h2>SPORTS DIRECT MOBILE APP TESTING</h2>
 <p><strong>Тестовые сценарии мобильного приложения Sports Direct</strong></p>
 
 <img src="https://img.shields.io/badge/PROJECT-SPORTS%20DIRECT-blue?style=for-the-badge">
-<img src="https://img.shields.io/badge/PLATFORM-MOBILE%20APPLICATION-purple?style=for-the-badge">
-<img src="https://img.shields.io/badge/TEST%20TYPE-MANUAL%20TESTING-orange?style=for-the-badge">
-<img src="https://img.shields.io/badge/SCENARIOS-35-success?style=for-the-badge">
+<img src="https://img.shields.io/badge/SCENARIOS-42-orange?style=for-the-badge">
+<img src="https://img.shields.io/badge/PLATFORM-iOS-black?style=for-the-badge">
+<img src="https://img.shields.io/badge/STATUS-APPROVED-success?style=for-the-badge">
 
 </div>
 
-<hr>
+---
 
-<h2>📌 1. DOCUMENT INFORMATION — ИНФОРМАЦИЯ О ДОКУМЕНТЕ</h2>
+<h2>📌 Overview / Обзор</h2>
+
+<p>
+В данном разделе представлены тестовые сценарии проекта Sports Direct Mobile App Testing.
+Сценарии определяют основные пользовательские потоки и функциональные области мобильного приложения, которые проверяются с помощью отдельных тест-кейсов.
+</p>
 
 <table>
-<tr>
-<th>Parameter — Параметр</th>
-<th>Value — Значение</th>
-</tr>
-<tr>
-<td>Project Name — Название проекта</td>
-<td>Sports Direct Mobile Application Testing</td>
-</tr>
-<tr>
-<td>Application — Приложение</td>
-<td>Sports Direct</td>
-</tr>
-<tr>
-<td>Document Name — Название документа</td>
-<td>Test Scenarios</td>
-</tr>
-<tr>
-<td>Document Version — Версия документа</td>
-<td>1.0</td>
-</tr>
-<tr>
-<td>Document Status — Статус документа</td>
-<td>Approved</td>
-</tr>
-<tr>
-<td>Testing Type — Тип тестирования</td>
-<td>Manual Testing</td>
-</tr>
-<tr>
-<td>Total Modules — Всего модулей</td>
-<td>13</td>
-</tr>
-<tr>
-<td>Total Scenarios — Всего сценариев</td>
-<td>35</td>
-</tr>
+<tr><td><strong>Project</strong></td><td>Sports Direct Mobile App Testing</td></tr>
+<tr><td><strong>Application</strong></td><td>Sports Direct</td></tr>
+<tr><td><strong>Platform</strong></td><td>iOS Mobile Application</td></tr>
+<tr><td><strong>Testing Type</strong></td><td>Manual Testing</td></tr>
+<tr><td><strong>Total Test Cases</strong></td><td>42</td></tr>
+<tr><td><strong>Test Environment</strong></td><td>iPhone 14 Pro Max / iOS 27.2.1</td></tr>
+<tr><td><strong>Test Date</strong></td><td>13.12.2026</td></tr>
+<tr><td><strong>Tester</strong></td><td>Егор Бортник</td></tr>
 </table>
 
-<hr>
-
-<h2>🎯 2. TEST SCENARIOS OVERVIEW — ОБЗОР ТЕСТОВЫХ СЦЕНАРИЕВ</h2>
-
-<p>
-The purpose of this document is to define the approved test scenarios for verifying the main functionality of the Sports Direct mobile application.
-</p>
-
-<p>
-Цель документа — определить утверждённые тестовые сценарии для проверки основных функций мобильного приложения Sports Direct.
-</p>
-
-<p>
-The scenarios cover application installation, user registration, account management, navigation, product browsing, shopping preferences, shopping cart operations, checkout, payment and mobile application behaviour.
-</p>
-
-<p>
-Сценарии охватывают установку приложения, регистрацию пользователя, управление аккаунтом, навигацию, просмотр товаров, настройки покупок, работу корзины, оформление заказа, оплату и поведение мобильного приложения.
-</p>
-
-<p>
-The test scenarios are divided into 13 functional modules and include 35 individual scenarios.
-</p>
-
-<p>
-Тестовые сценарии разделены на 13 функциональных модулей и включают 35 отдельных сценариев.
-</p>
-
-<hr>
-
-<h2>🎯 3. TESTING OBJECTIVES — ЦЕЛИ ТЕСТИРОВАНИЯ</h2>
-
-<p>The main objectives of the test scenarios are:</p>
-<p>Основные цели тестовых сценариев:</p>
-
-<ol>
-<li>Verify application installation and launch — Проверить установку и запуск приложения.</li>
-<li>Verify user registration and account creation — Проверить регистрацию пользователя и создание учётной записи.</li>
-<li>Verify login, logout and account management — Проверить вход, выход и управление аккаунтом.</li>
-<li>Verify homepage content and application navigation — Проверить главную страницу и навигацию приложения.</li>
-<li>Verify product catalog, categories, filters and sorting — Проверить каталог товаров, категории, фильтры и сортировку.</li>
-<li>Verify product search functionality — Проверить работу поиска товаров.</li>
-<li>Verify product details and available options — Проверить информацию о товарах и доступные варианты.</li>
-<li>Verify shopping preferences and personalisation — Проверить настройки покупок и персонализацию.</li>
-<li>Verify shopping cart operations — Проверить операции с корзиной.</li>
-<li>Verify checkout and delivery selection — Проверить оформление заказа и выбор доставки.</li>
-<li>Verify available payment methods and payment processing — Проверить способы оплаты и обработку платежей.</li>
-<li>Verify order confirmation and tracking — Проверить подтверждение и отслеживание заказа.</li>
-<li>Verify push notification permissions and delivery — Проверить разрешения и получение push-уведомлений.</li>
-<li>Verify mobile interface and application behaviour — Проверить мобильный интерфейс и поведение приложения.</li>
-</ol>
-
-<hr>
-
-<h2>🔍 4. TEST SCENARIOS SCOPE — ОБЛАСТЬ ТЕСТОВЫХ СЦЕНАРИЕВ</h2>
-
-<p>
-The following functional modules are included in the test scenarios:
-</p>
-
-<p>
-В тестовые сценарии включены следующие функциональные модули:
-</p>
+<h2>🎯 Scenario Coverage / Покрытие тестовыми сценариями</h2>
 
 <table>
 <tr>
-<th>№</th>
-<th>Module — Модуль</th>
-<th>Scenarios — Сценарии</th>
-</tr>
-<tr>
-<td>01</td>
-<td>Installation & Registration — Установка и регистрация</td>
-<td align="center">5</td>
-</tr>
-<tr>
-<td>02</td>
-<td>Login & Account Management — Вход и управление аккаунтом</td>
-<td align="center">4</td>
-</tr>
-<tr>
-<td>03</td>
-<td>Homepage & Navigation — Главная страница и навигация</td>
-<td align="center">3</td>
-</tr>
-<tr>
-<td>04</td>
-<td>Product Catalog — Каталог товаров</td>
-<td align="center">3</td>
-</tr>
-<tr>
-<td>05</td>
-<td>Product Search — Поиск товаров</td>
-<td align="center">3</td>
-</tr>
-<tr>
-<td>06</td>
-<td>Product Details — Информация о товаре</td>
-<td align="center">3</td>
-</tr>
-<tr>
-<td>07</td>
-<td>Shopping Preferences & Personalisation — Настройки покупок и персонализация</td>
-<td align="center">2</td>
-</tr>
-<tr>
-<td>08</td>
-<td>Shopping Cart — Корзина</td>
-<td align="center">3</td>
-</tr>
-<tr>
-<td>09</td>
-<td>Checkout — Оформление заказа</td>
-<td align="center">3</td>
-</tr>
-<tr>
-<td>10</td>
-<td>Payment — Оплата</td>
-<td align="center">2</td>
-</tr>
-<tr>
-<td>11</td>
-<td>Order Management — Управление заказами</td>
-<td align="center">1</td>
-</tr>
-<tr>
-<td>12</td>
-<td>Push Notifications — Push-уведомления</td>
-<td align="center">1</td>
-</tr>
-<tr>
-<td>13</td>
-<td>Mobile UI & App Behavior — Мобильный интерфейс и поведение приложения</td>
-<td align="center">2</td>
-</tr>
-<tr>
-<th colspan="2">TOTAL — ВСЕГО</th>
-<th>35</th>
-</tr>
-</table>
-
-<hr>
-
-<h2>🧪 5. DETAILED TEST SCENARIOS — ПОДРОБНЫЕ ТЕСТОВЫЕ СЦЕНАРИИ</h2>
-
-<h3>📱 5.1. Installation & Registration — Установка и регистрация</h3>
-
-<table>
-<tr>
-<th>Test Scenario ID</th>
-<th>Test Scenario — Тестовый сценарий</th>
-<th>Expected Result — Ожидаемый результат</th>
+<th>ID</th>
+<th>Scenario / Сценарий</th>
+<th>Test Cases / Тест-кейсы</th>
+<th>Count</th>
 </tr>
 <tr>
 <td>TS-001</td>
-<td>Verify application installation — Проверка установки приложения</td>
-<td>Приложение успешно устанавливается на мобильное устройство.</td>
+<td>Installation and Registration / Установка и регистрация</td>
+<td>TC-001 – TC-005</td>
+<td>5</td>
 </tr>
 <tr>
 <td>TS-002</td>
-<td>Verify application launch — Проверка запуска приложения</td>
-<td>Приложение запускается без ошибок и отображает начальный экран.</td>
+<td>Login and Account Management / Авторизация и управление аккаунтом</td>
+<td>TC-006 – TC-009</td>
+<td>4</td>
 </tr>
 <tr>
 <td>TS-003</td>
-<td>Verify registration form display — Проверка отображения формы регистрации</td>
-<td>Форма регистрации открывается и отображает необходимые поля.</td>
+<td>Homepage and Navigation / Главная страница и навигация</td>
+<td>TC-010 – TC-012</td>
+<td>3</td>
 </tr>
 <tr>
 <td>TS-004</td>
-<td>Verify registration with valid data — Проверка регистрации с корректными данными</td>
-<td>Пользователь может успешно создать учётную запись.</td>
+<td>Product Catalog / Каталог товаров</td>
+<td>TC-013 – TC-016</td>
+<td>4</td>
 </tr>
 <tr>
 <td>TS-005</td>
-<td>Verify registration form validation — Проверка валидации формы регистрации</td>
-<td>Приложение корректно обрабатывает некорректные и незаполненные данные.</td>
-</tr>
-</table>
-
-<h3>👤 5.2. Login & Account Management — Вход и управление аккаунтом</h3>
-
-<table>
-<tr>
-<th>Test Scenario ID</th>
-<th>Test Scenario — Тестовый сценарий</th>
-<th>Expected Result — Ожидаемый результат</th>
+<td>Product Search / Поиск товаров</td>
+<td>TC-017 – TC-019</td>
+<td>3</td>
 </tr>
 <tr>
 <td>TS-006</td>
-<td>Verify login with valid credentials — Проверка входа с корректными данными</td>
-<td>Пользователь успешно входит в свою учётную запись.</td>
+<td>Product Details / Информация о товаре</td>
+<td>TC-020 – TC-022</td>
+<td>3</td>
 </tr>
 <tr>
 <td>TS-007</td>
-<td>Verify login with invalid credentials — Проверка входа с некорректными данными</td>
-<td>Приложение отклоняет неверные данные и отображает соответствующее сообщение.</td>
+<td>Shopping Preferences and Personalisation / Предпочтения и персонализация</td>
+<td>TC-023 – TC-024</td>
+<td>2</td>
 </tr>
 <tr>
 <td>TS-008</td>
-<td>Verify password recovery — Проверка восстановления пароля</td>
-<td>Пользователь может инициировать восстановление пароля.</td>
+<td>Shopping Cart / Корзина покупок</td>
+<td>TC-025 – TC-027</td>
+<td>3</td>
 </tr>
 <tr>
 <td>TS-009</td>
-<td>Verify user logout — Проверка выхода из аккаунта</td>
-<td>Пользователь успешно выходит из учётной записи.</td>
-</tr>
-</table>
-
-<h3>🏠 5.3. Homepage & Navigation — Главная страница и навигация</h3>
-
-<table>
-<tr>
-<th>Test Scenario ID</th>
-<th>Test Scenario — Тестовый сценарий</th>
-<th>Expected Result — Ожидаемый результат</th>
+<td>Checkout / Оформление заказа</td>
+<td>TC-028 – TC-031</td>
+<td>4</td>
 </tr>
 <tr>
 <td>TS-010</td>
-<td>Verify homepage content display — Проверка отображения главной страницы</td>
-<td>Главная страница отображается корректно, основные элементы доступны.</td>
+<td>Payment / Оплата</td>
+<td>TC-032 – TC-033</td>
+<td>2</td>
 </tr>
 <tr>
 <td>TS-011</td>
-<td>Verify main navigation menu — Проверка основного меню навигации</td>
-<td>Основное меню отображается и позволяет переходить в доступные разделы.</td>
+<td>Order Management / Управление заказами</td>
+<td>TC-034 – TC-035</td>
+<td>2</td>
 </tr>
 <tr>
 <td>TS-012</td>
-<td>Verify navigation between application sections — Проверка переходов между разделами приложения</td>
-<td>Переходы между разделами выполняются корректно.</td>
-</tr>
-</table>
-
-<h3>🛍️ 5.4. Product Catalog — Каталог товаров</h3>
-
-<table>
-<tr>
-<th>Test Scenario ID</th>
-<th>Test Scenario — Тестовый сценарий</th>
-<th>Expected Result — Ожидаемый результат</th>
+<td>Push Notifications / Push-уведомления</td>
+<td>TC-036 – TC-037</td>
+<td>2</td>
 </tr>
 <tr>
 <td>TS-013</td>
-<td>Verify product catalog display — Проверка отображения каталога товаров</td>
-<td>Каталог отображает доступные товары и основную информацию о них.</td>
+<td>Mobile UI and App Behavior / Интерфейс и поведение приложения</td>
+<td>TC-038 – TC-042</td>
+<td>5</td>
 </tr>
 <tr>
-<td>TS-014</td>
-<td>Verify product category navigation — Проверка перехода по категориям товаров</td>
-<td>При выборе категории отображаются соответствующие товары.</td>
-</tr>
-<tr>
-<td>TS-015</td>
-<td>Verify product filtering and sorting — Проверка фильтрации и сортировки товаров</td>
-<td>Фильтры и сортировка корректно изменяют список отображаемых товаров.</td>
+<td colspan="3"><strong>Total / Всего</strong></td>
+<td><strong>42</strong></td>
 </tr>
 </table>
 
-<h3>🔎 5.5. Product Search — Поиск товаров</h3>
+<h2>📋 Test Scenarios / Тестовые сценарии</h2>
+
+<h3>TS-001 — Installation and Registration / Установка и регистрация</h3>
+<p><strong>Objective / Цель:</strong> Проверить установку приложения, его запуск и процесс создания новой учётной записи.</p>
+<ul>
+<li>TC-001 — Application Installation / Установка приложения.</li>
+<li>TC-002 — Application Launch / Запуск приложения.</li>
+<li>TC-003 — Registration Form Display / Отображение формы регистрации.</li>
+<li>TC-004 — Registration With Valid Data / Регистрация с корректными данными.</li>
+<li>TC-005 — Registration Form Validation / Проверка валидации формы регистрации.</li>
+</ul>
+<p><strong>Precondition / Предусловие:</strong> Приложение не установлено или пользователь ещё не зарегистрирован.</p>
+
+<h3>TS-002 — Login and Account Management / Авторизация и управление аккаунтом</h3>
+<p><strong>Objective / Цель:</strong> Проверить вход в существующую учётную запись, обработку некорректных данных, восстановление пароля и выход из аккаунта.</p>
+<ul>
+<li>TC-006 — Login With Valid Credentials / Вход с корректными учётными данными.</li>
+<li>TC-007 — Login With Invalid Credentials / Вход с некорректными учётными данными.</li>
+<li>TC-008 — Password Recovery / Восстановление пароля.</li>
+<li>TC-009 — User Logout / Выход пользователя из аккаунта.</li>
+</ul>
+<p><strong>Precondition / Предусловие:</strong> Для TC-006–TC-008 существует зарегистрированная учётная запись. TC-009 начинается с авторизованной сессии.</p>
+
+<h3>TS-003 — Homepage and Navigation / Главная страница и навигация</h3>
+<p><strong>Objective / Цель:</strong> Проверить содержимое главной страницы и переходы между основными разделами приложения.</p>
+<ul>
+<li>TC-010 — Homepage Content Display / Отображение содержимого главной страницы.</li>
+<li>TC-011 — Main Navigation Menu / Основное навигационное меню.</li>
+<li>TC-012 — Navigation Between Application Sections / Навигация между разделами приложения.</li>
+</ul>
+<p><strong>Precondition / Предусловие:</strong> Пользователь успешно авторизован.</p>
+
+<h3>TS-004 — Product Catalog / Каталог товаров</h3>
+<p><strong>Objective / Цель:</strong> Проверить отображение каталога, переходы по категориям, фильтрацию и сортировку товаров.</p>
+<ul>
+<li>TC-013 — Product Catalog Display / Отображение каталога товаров.</li>
+<li>TC-014 — Product Category Navigation / Переход между категориями товаров.</li>
+<li>TC-015 — Product Filtering / Фильтрация товаров.</li>
+<li>TC-016 — Product Sorting / Сортировка товаров.</li>
+</ul>
+<p><strong>Precondition / Предусловие:</strong> Пользователь успешно авторизован.</p>
+
+<h3>TS-005 — Product Search / Поиск товаров</h3>
+<p><strong>Objective / Цель:</strong> Проверить поиск товаров по полному и частичному названию, а также обработку отсутствующих результатов.</p>
+<ul>
+<li>TC-017 — Product Search By Full Name / Поиск по полному названию.</li>
+<li>TC-018 — Product Search By Partial Name / Поиск по части названия.</li>
+<li>TC-019 — Search Without Matching Results / Поиск без совпадений.</li>
+</ul>
+<p><strong>Precondition / Предусловие:</strong> Пользователь успешно авторизован.</p>
+
+<h3>TS-006 — Product Details / Информация о товаре</h3>
+<p><strong>Objective / Цель:</strong> Проверить карточку товара, отображение изображений, описания и доступных параметров товара.</p>
+<ul>
+<li>TC-020 — Product Details Page / Страница с информацией о товаре.</li>
+<li>TC-021 — Product Images Display / Отображение изображений товара.</li>
+<li>TC-022 — Product Information And Available Options / Информация о товаре и доступные варианты.</li>
+</ul>
+<p><strong>Precondition / Предусловие:</strong> Пользователь успешно авторизован. Доступен каталог товаров.</p>
+
+<h3>TS-007 — Shopping Preferences and Personalisation / Предпочтения и персонализация</h3>
+<p><strong>Objective / Цель:</strong> Проверить настройки покупательских предпочтений и функции персонализации приложения.</p>
+<ul>
+<li>TC-023 — Shopping Preferences Configuration / Настройка покупательских предпочтений.</li>
+<li>TC-024 — Product Personalisation / Персонализация товаров.</li>
+</ul>
+<p><strong>Precondition / Предусловие:</strong> Пользователь успешно авторизован.</p>
+
+<h3>TS-008 — Shopping Cart / Корзина покупок</h3>
+<p><strong>Objective / Цель:</strong> Проверить добавление товара в корзину, изменение количества и удаление товара.</p>
+<ul>
+<li>TC-025 — Add Product To Cart / Добавление товара в корзину.</li>
+<li>TC-026 — Change Product Quantity / Изменение количества товара.</li>
+<li>TC-027 — Remove Product From Cart / Удаление товара из корзины.</li>
+</ul>
+<p><strong>Precondition / Предусловие:</strong> Пользователь успешно авторизован. Для проверки подготовлен доступный товар.</p>
+
+<h3>TS-009 — Checkout / Оформление заказа</h3>
+<p><strong>Objective / Цель:</strong> Проверить начало оформления заказа, валидацию данных, выбор адреса и способа доставки.</p>
+<ul>
+<li>TC-028 — Checkout Process Initiation / Начало оформления заказа.</li>
+<li>TC-029 — Checkout Form Validation / Проверка валидации формы оформления заказа.</li>
+<li>TC-030 — Delivery Address Selection / Выбор адреса доставки.</li>
+<li>TC-031 — Delivery Method Selection / Выбор способа доставки.</li>
+</ul>
+<p><strong>Precondition / Предусловие:</strong> Пользователь успешно авторизован. В корзине имеется товар.</p>
+
+<h3>TS-010 — Payment / Оплата</h3>
+<p><strong>Objective / Цель:</strong> Проверить отображение доступных способов оплаты и поведение приложения на этапе обработки платежа в пределах тестового сценария.</p>
+<ul>
+<li>TC-032 — Available Payment Methods / Доступные способы оплаты.</li>
+<li>TC-033 — Payment Processing / Обработка оплаты.</li>
+</ul>
+<p><strong>Precondition / Предусловие:</strong> Пользователь успешно авторизован. Доступен этап оплаты. Не выполнять реальный платёж без специально подготовленной тестовой среды.</p>
+
+<h3>TS-011 — Order Management / Управление заказами</h3>
+<p><strong>Objective / Цель:</strong> Проверить отображение подтверждения заказа и доступность информации об отслеживании заказа.</p>
+<ul>
+<li>TC-034 — Order Confirmation / Подтверждение заказа.</li>
+<li>TC-035 — Order Tracking / Отслеживание заказа.</li>
+</ul>
+<p><strong>Precondition / Предусловие:</strong> Пользователь успешно авторизован. Для проверок, требующих существующий заказ, используется доступный тестовый или ранее созданный заказ.</p>
+
+<h3>TS-012 — Push Notifications / Push-уведомления</h3>
+<p><strong>Objective / Цель:</strong> Проверить разрешения на push-уведомления и получение уведомлений приложением.</p>
+<ul>
+<li>TC-036 — Push Notification Permissions / Разрешения на push-уведомления.</li>
+<li>TC-037 — Push Notification Delivery / Получение push-уведомлений.</li>
+</ul>
+<p><strong>Precondition / Предусловие:</strong> Приложение установлено. Пользователь успешно авторизован для сценариев, требующих авторизованную сессию.</p>
+
+<h3>TS-013 — Mobile UI and App Behavior / Интерфейс и поведение приложения</h3>
+<p><strong>Objective / Цель:</strong> Проверить адаптацию интерфейса, работу приложения в фоновом режиме, реакцию на потерю сети, восстановление соединения и сохранение состояния после перезапуска.</p>
+<ul>
+<li>TC-038 — Mobile Interface Layout / Отображение мобильного интерфейса.</li>
+<li>TC-039 — App Background Operation / Работа приложения в фоновом режиме.</li>
+<li>TC-040 — Network Interruption / Прерывание сетевого соединения.</li>
+<li>TC-041 — App Recovery After Network Restoration / Восстановление приложения после восстановления сети.</li>
+<li>TC-042 — Session And Data Persistence After App Restart / Сохранение сессии и данных после перезапуска приложения.</li>
+</ul>
+<p><strong>Precondition / Предусловие:</strong> Пользователь успешно авторизован. Приложение установлено и запущено.</p>
+
+<h2>🛠 Test Environment / Тестовая среда</h2>
 
 <table>
-<tr>
-<th>Test Scenario ID</th>
-<th>Test Scenario — Тестовый сценарий</th>
-<th>Expected Result — Ожидаемый результат</th>
-</tr>
-<tr>
-<td>TS-016</td>
-<td>Verify product search by full name — Проверка поиска по полному названию</td>
-<td>Отображаются товары, соответствующие полному поисковому запросу.</td>
-</tr>
-<tr>
-<td>TS-017</td>
-<td>Verify product search by partial name — Проверка поиска по части названия</td>
-<td>Отображаются товары, соответствующие частичному поисковому запросу.</td>
-</tr>
-<tr>
-<td>TS-018</td>
-<td>Verify search without matching results — Проверка поиска без совпадений</td>
-<td>Приложение корректно отображает состояние отсутствия результатов.</td>
-</tr>
+<tr><td><strong>Device</strong></td><td>iPhone 14 Pro Max</td></tr>
+<tr><td><strong>Operating System</strong></td><td>iOS 27.2.1</td></tr>
+<tr><td><strong>Application</strong></td><td>Sports Direct Mobile App</td></tr>
+<tr><td><strong>Platform</strong></td><td>iOS</td></tr>
+<tr><td><strong>Testing Type</strong></td><td>Manual Testing</td></tr>
+<tr><td><strong>Test Date</strong></td><td>13.12.2026</td></tr>
 </table>
 
-<h3>📦 5.6. Product Details — Информация о товаре</h3>
-
-<table>
-<tr>
-<th>Test Scenario ID</th>
-<th>Test Scenario — Тестовый сценарий</th>
-<th>Expected Result — Ожидаемый результат</th>
-</tr>
-<tr>
-<td>TS-019</td>
-<td>Verify product details page — Проверка страницы товара</td>
-<td>Страница товара открывается и отображает доступную информацию.</td>
-</tr>
-<tr>
-<td>TS-020</td>
-<td>Verify product images display — Проверка отображения изображений товара</td>
-<td>Изображения товара загружаются и отображаются корректно.</td>
-</tr>
-<tr>
-<td>TS-021</td>
-<td>Verify product information and available options — Проверка информации о товаре и доступных вариантов</td>
-<td>Информация и доступные варианты товара отображаются корректно.</td>
-</tr>
-</table>
-
-<h3>⚙️ 5.7. Shopping Preferences & Personalisation — Настройки покупок и персонализация</h3>
-
-<table>
-<tr>
-<th>Test Scenario ID</th>
-<th>Test Scenario — Тестовый сценарий</th>
-<th>Expected Result — Ожидаемый результат</th>
-</tr>
-<tr>
-<td>TS-022</td>
-<td>Verify shopping preferences configuration — Проверка настройки предпочтений покупателя</td>
-<td>Пользователь может просматривать и настраивать доступные предпочтения покупок.</td>
-</tr>
-<tr>
-<td>TS-023</td>
-<td>Verify product personalisation — Проверка персонализации товара</td>
-<td>Доступные параметры персонализации товара отображаются и работают корректно.</td>
-</tr>
-</table>
-
-<h3>🛒 5.8. Shopping Cart — Корзина</h3>
-
-<table>
-<tr>
-<th>Test Scenario ID</th>
-<th>Test Scenario — Тестовый сценарий</th>
-<th>Expected Result — Ожидаемый результат</th>
-</tr>
-<tr>
-<td>TS-024</td>
-<td>Verify adding a product to the cart — Проверка добавления товара в корзину</td>
-<td>Выбранный товар успешно добавляется в корзину.</td>
-</tr>
-<tr>
-<td>TS-025</td>
-<td>Verify changing product quantity — Проверка изменения количества товара</td>
-<td>Количество товара изменяется, а итоговая сумма пересчитывается корректно.</td>
-</tr>
-<tr>
-<td>TS-026</td>
-<td>Verify removing a product from the cart — Проверка удаления товара из корзины</td>
-<td>Выбранный товар удаляется из корзины.</td>
-</tr>
-</table>
-
-<h3>🧾 5.9. Checkout — Оформление заказа</h3>
-
-<table>
-<tr>
-<th>Test Scenario ID</th>
-<th>Test Scenario — Тестовый сценарий</th>
-<th>Expected Result — Ожидаемый результат</th>
-</tr>
-<tr>
-<td>TS-027</td>
-<td>Verify checkout process initiation — Проверка начала оформления заказа</td>
-<td>Пользователь может перейти от корзины к оформлению заказа.</td>
-</tr>
-<tr>
-<td>TS-028</td>
-<td>Verify checkout form validation — Проверка валидации формы оформления заказа</td>
-<td>Приложение корректно проверяет обязательные поля и введённые данные.</td>
-</tr>
-<tr>
-<td>TS-029</td>
-<td>Verify delivery address and method selection — Проверка адреса и способа доставки</td>
-<td>Пользователь может выбрать доступный адрес и способ доставки.</td>
-</tr>
-</table>
-
-<h3>💳 5.10. Payment — Оплата</h3>
-
-<table>
-<tr>
-<th>Test Scenario ID</th>
-<th>Test Scenario — Тестовый сценарий</th>
-<th>Expected Result — Ожидаемый результат</th>
-</tr>
-<tr>
-<td>TS-030</td>
-<td>Verify available payment methods — Проверка доступных способов оплаты</td>
-<td>Приложение отображает доступные для выбранного заказа способы оплаты.</td>
-</tr>
-<tr>
-<td>TS-031</td>
-<td>Verify payment processing — Проверка обработки оплаты</td>
-<td>Приложение корректно обрабатывает результат платёжной операции.</td>
-</tr>
-</table>
-
-<h3>📋 5.11. Order Management — Управление заказами</h3>
-
-<table>
-<tr>
-<th>Test Scenario ID</th>
-<th>Test Scenario — Тестовый сценарий</th>
-<th>Expected Result — Ожидаемый результат</th>
-</tr>
-<tr>
-<td>TS-032</td>
-<td>Verify order confirmation and order tracking — Проверка подтверждения и отслеживания заказа</td>
-<td>После успешного оформления заказа отображается подтверждение и доступная информация для отслеживания.</td>
-</tr>
-</table>
-
-<h3>🔔 5.12. Push Notifications — Push-уведомления</h3>
-
-<table>
-<tr>
-<th>Test Scenario ID</th>
-<th>Test Scenario — Тестовый сценарий</th>
-<th>Expected Result — Ожидаемый результат</th>
-</tr>
-<tr>
-<td>TS-033</td>
-<td>Verify push notification permissions and delivery — Проверка разрешений и получения push-уведомлений</td>
-<td>Приложение корректно обрабатывает разрешения и получение доступных push-уведомлений.</td>
-</tr>
-</table>
-
-<h3>📲 5.13. Mobile UI & App Behavior — Мобильный интерфейс и поведение приложения</h3>
-
-<table>
-<tr>
-<th>Test Scenario ID</th>
-<th>Test Scenario — Тестовый сценарий</th>
-<th>Expected Result — Ожидаемый результат</th>
-</tr>
-<tr>
-<td>TS-034</td>
-<td>Verify mobile interface layout — Проверка расположения элементов мобильного интерфейса</td>
-<td>Элементы интерфейса отображаются корректно и остаются доступными для взаимодействия.</td>
-</tr>
-<tr>
-<td>TS-035</td>
-<td>Verify application behavior during background operation and network interruption — Проверка поведения приложения в фоновом режиме и при потере соединения</td>
-<td>Приложение корректно обрабатывает переход в фоновый режим и восстановление сетевого соединения.</td>
-</tr>
-</table>
-
-<hr>
-
-<h2>📊 6. TEST SCENARIO SUMMARY — СВОДКА ТЕСТОВЫХ СЦЕНАРИЕВ</h2>
-
-<table>
-<tr>
-<th>Parameter — Параметр</th>
-<th>Value — Значение</th>
-</tr>
-<tr>
-<td>Total Test Modules — Всего тестовых модулей</td>
-<td>13</td>
-</tr>
-<tr>
-<td>Total Test Scenarios — Всего тестовых сценариев</td>
-<td>35</td>
-</tr>
-<tr>
-<td>Scenario ID Range — Диапазон идентификаторов</td>
-<td>TS-001 — TS-035</td>
-</tr>
-<tr>
-<td>Testing Type — Тип тестирования</td>
-<td>Manual Testing — Ручное тестирование</td>
-</tr>
-<tr>
-<td>Application Type — Тип приложения</td>
-<td>Mobile Application — Мобильное приложение</td>
-</tr>
-</table>
-
-<hr>
-
-<h2>⚙️ 7. TEST EXECUTION APPROACH — ПОДХОД К ВЫПОЛНЕНИЮ ТЕСТИРОВАНИЯ</h2>
-
-<p>
-Each approved test scenario will be covered by one or more detailed test cases.
-</p>
-
-<p>
-Каждый утверждённый тестовый сценарий будет покрываться одним или несколькими подробными тест-кейсами.
-</p>
-
-<p>The testing process includes:</p>
-<p>Процесс тестирования включает:</p>
-
-<ol>
-<li>Application installation and initial launch — Установка и первоначальный запуск приложения.</li>
-<li>User registration and account verification — Регистрация пользователя и проверка учётной записи.</li>
-<li>Execution of functional test scenarios — Выполнение функциональных тестовых сценариев.</li>
-<li>Comparison of actual and expected results — Сравнение фактических и ожидаемых результатов.</li>
-<li>Documentation of detected defects — Документирование обнаруженных дефектов.</li>
-<li>Preparation of test execution results — Подготовка результатов выполнения тестирования.</li>
-</ol>
-
-<hr>
-
-<h2>📌 8. TEST EXECUTION NOTES — ПРИМЕЧАНИЯ ПО ВЫПОЛНЕНИЮ ТЕСТИРОВАНИЯ</h2>
+<h2>📌 Execution Rules / Правила выполнения</h2>
 
 <ul>
-<li>All scenarios are defined for manual testing — Все сценарии предназначены для ручного тестирования.</li>
-<li>Actual application behaviour will be verified during test execution — Фактическое поведение приложения будет проверяться во время выполнения тестирования.</li>
-<li>Unavailable functionality will be documented accordingly — Недоступная функциональность будет соответствующим образом задокументирована.</li>
-<li>Test results will be recorded in the corresponding test cases — Результаты тестирования будут зафиксированы в соответствующих тест-кейсах.</li>
-<li>Detected defects will be documented in Bug Reports — Обнаруженные дефекты будут задокументированы в отчётах об ошибках.</li>
-<li>Real purchases and payments will not be performed without explicit authorization — Реальные покупки и платежи не будут выполняться без отдельного разрешения.</li>
+<li>Каждый тест-кейс выполняется отдельно в соответствии с его предусловиями и шагами.</li>
+<li>Для тестов TC-010–TC-042 используется авторизованная учётная запись, если тест-кейс не проверяет авторизацию или выход.</li>
+<li>После выполнения TC-009 для дальнейших проверок необходимо повторно авторизоваться.</li>
+<li>Результат каждого тест-кейса фиксируется отдельно.</li>
+<li>Фактические дефекты документируются в Bug Reports.</li>
+<li>Гипотетические примеры дефектов не считаются обнаруженными ошибками без фактического воспроизведения.</li>
 </ul>
 
-<hr>
-
-<h2>🏁 9. ACCEPTANCE CRITERIA — КРИТЕРИИ ПРИНЯТИЯ</h2>
-
-<p>
-The test scenarios are considered ready for execution when:
-</p>
-
-<p>
-Тестовые сценарии считаются готовыми к выполнению, когда:
-</p>
-
-<ul>
-<li>All 35 scenarios are documented — Все 35 сценариев задокументированы.</li>
-<li>Each scenario has a unique identifier — Каждый сценарий имеет уникальный идентификатор.</li>
-<li>Expected results are defined — Для сценариев определены ожидаемые результаты.</li>
-<li>All scenarios are grouped into 13 functional modules — Все сценарии распределены по 13 функциональным модулям.</li>
-<li>Scenarios are consistent with the approved Test Plan — Сценарии соответствуют утверждённому плану тестирования.</li>
-</ul>
-
-<hr>
+<h2>📌 Scenario Status / Статус тестовых сценариев</h2>
 
 <div align="center">
-
-<strong>SPORTS DIRECT MOBILE APPLICATION TESTING</strong>
-
-<p>Test Scenarios — Тестовые сценарии</p>
-<p>35 Approved Test Scenarios</p>
-<p>13 Functional Modules</p>
-<p>Document Version 1.0</p>
-
+<img src="https://img.shields.io/badge/STATUS-APPROVED-success?style=for-the-badge">
+<img src="https://img.shields.io/badge/TOTAL-42%20TEST%20CASES-blue?style=for-the-badge">
+<img src="https://img.shields.io/badge/MODULES-13-orange?style=for-the-badge">
 </div>
+
+<p align="center">
+<strong>Approved Test Scenarios — Sports Direct Mobile App Testing</strong>
+</p>
