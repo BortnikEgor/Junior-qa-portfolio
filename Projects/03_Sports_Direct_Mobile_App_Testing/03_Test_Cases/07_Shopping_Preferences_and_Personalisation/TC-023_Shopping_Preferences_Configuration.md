@@ -1,1 +1,122 @@
+<div align="center">
 
+<h1>🧪 TEST CASE TC-023</h1>
+<h2>SHOPPING PREFERENCES CONFIGURATION — НАСТРОЙКА ПРЕДПОЧТЕНИЙ ПОКУПОК</h2>
+<p><strong>Verification of shopping preferences configuration — Проверка настройки предпочтений покупок</strong></p>
+
+<img src="https://img.shields.io/badge/PROJECT-SPORTS%20DIRECT-blue?style=for-the-badge">
+<img src="https://img.shields.io/badge/TYPE-FUNCTIONAL%20TESTING-purple?style=for-the-badge">
+<img src="https://img.shields.io/badge/PRIORITY-MEDIUM-yellow?style=for-the-badge">
+<img src="https://img.shields.io/badge/STATUS-PASS-brightgreen?style=for-the-badge">
+
+</div>
+
+---
+
+<h2>📋 1. TEST CASE INFORMATION — ИНФОРМАЦИЯ О ТЕСТ-КЕЙСЕ</h2>
+
+<table>
+<tr><td>Test Case ID — Идентификатор тест-кейса</td><td>TC-023</td></tr>
+<tr><td>Test Case Title — Название тест-кейса</td><td>Shopping Preferences Configuration — Настройка предпочтений покупок</td></tr>
+<tr><td>Module — Модуль</td><td>Shopping Preferences and Personalisation — Предпочтения покупок и персонализация</td></tr>
+<tr><td>Test Type — Тип тестирования</td><td>Functional Testing — Функциональное тестирование</td></tr>
+<tr><td>Priority — Приоритет</td><td>Medium — Средний</td></tr>
+</table>
+
+---
+
+<h2>🎯 2. TEST OBJECTIVE — ЦЕЛЬ ТЕСТИРОВАНИЯ</h2>
+
+<p>
+Verify that the user can access and configure available shopping preferences in the application.
+<br>
+Проверить, что пользователь может открыть и настроить доступные предпочтения покупок в приложении.
+</p>
+
+---
+
+<h2>⚙️ 3. PRECONDITIONS — ПРЕДУСЛОВИЯ</h2>
+
+<ol>
+<li>The Sports Direct application is installed and launched.<br>Приложение Sports Direct установлено и запущено.</li>
+<li>A user account has been successfully registered.<br>Учётная запись пользователя успешно зарегистрирована.</li>
+<li>The user is successfully logged in.<br>Пользователь успешно авторизован.</li>
+<li>The account or shopping preferences section is accessible.<br>Раздел учётной записи или предпочтений покупок доступен.</li>
+<li>An internet connection is available.<br>Доступно подключение к интернету.</li>
+</ol>
+
+---
+
+<h2>📝 4. TEST DATA — ТЕСТОВЫЕ ДАННЫЕ</h2>
+
+<table>
+<tr><th>Data — Данные</th><th>Value — Значение</th></tr>
+<tr><td>User state</td><td>Authenticated — Авторизован</td></tr>
+<tr><td>Preferences</td><td>Available shopping preferences — Доступные предпочтения покупок</td></tr>
+<tr><td>Configuration</td><td>One available preference — Одно доступное предпочтение</td></tr>
+</table>
+
+---
+
+<h2>📱 5. TEST ENVIRONMENT — ТЕСТОВАЯ СРЕДА</h2>
+
+<table>
+<tr><td>Device — Устройство</td><td>iPhone 14 Pro Max</td></tr>
+<tr><td>Operating System — Операционная система</td><td>iOS 27.2.1</td></tr>
+<tr><td>Application — Приложение</td><td>Sports Direct Mobile App</td></tr>
+<tr><td>Testing Date — Дата тестирования</td><td>13.12.2026</td></tr>
+<tr><td>Execution Date — Дата выполнения</td><td>13.12.2026</td></tr>
+</table>
+
+---
+
+<h2>🚀 6. TEST STEPS — ШАГИ ТЕСТИРОВАНИЯ</h2>
+
+<table>
+<tr><th>Step</th><th>Action — Действие</th><th>Expected Result — Ожидаемый результат</th></tr>
+<tr><td>1</td><td>Open the account or shopping preferences section.<br>Открыть раздел учётной записи или предпочтений покупок.</td><td>The selected section opens successfully.<br>Выбранный раздел успешно открывается.</td></tr>
+<tr><td>2</td><td>Locate the available shopping preferences.<br>Найти доступные предпочтения покупок.</td><td>The available preference settings are displayed.<br>Отображаются доступные настройки предпочтений.</td></tr>
+<tr><td>3</td><td>Select an available preference.<br>Выбрать доступное предпочтение.</td><td>The selected preference is marked or updated.<br>Выбранное предпочтение отмечается или обновляется.</td></tr>
+<tr><td>4</td><td>Save or confirm the preference if required.<br>Сохранить или подтвердить предпочтение, если это требуется.</td><td>The application accepts the selected preference.<br>Приложение принимает выбранное предпочтение.</td></tr>
+<tr><td>5</td><td>Return to the preferences section and review the selection.<br>Вернуться в раздел предпочтений и проверить выбор.</td><td>The configured preference is displayed correctly.<br>Настроенное предпочтение отображается корректно.</td></tr>
+</table>
+
+---
+
+<h2>✅ 7. EXPECTED RESULT — ОЖИДАЕМЫЙ РЕЗУЛЬТАТ</h2>
+
+<p>
+Available shopping preferences can be configured successfully. The application reflects the selected preference after saving or confirming the changes.
+<br>
+Доступные предпочтения покупок успешно настраиваются. После сохранения или подтверждения изменений приложение отображает выбранные предпочтения.
+</p>
+
+---
+
+<h2>📊 8. ACTUAL RESULT — ФАКТИЧЕСКИЙ РЕЗУЛЬТАТ</h2>
+
+<p>
+The shopping preferences section was accessible. The selected preference was configured and displayed correctly.
+<br>
+Раздел предпочтений покупок был доступен. Выбранное предпочтение успешно настроено и отображалось корректно.
+</p>
+
+---
+
+<h2>🏁 9. EXECUTION STATUS — СТАТУС ВЫПОЛНЕНИЯ</h2>
+
+<div align="center">
+<img src="https://img.shields.io/badge/TEST%20RESULT-PASS-brightgreen?style=for-the-badge">
+<p><strong>PASS — ТЕСТ ПРОЙДЕН</strong></p>
+</div>
+
+---
+
+<h2>📎 10. EVIDENCE — ДОКАЗАТЕЛЬСТВА</h2>
+
+<p>Not Attached — Скриншоты не приложены.</p>
+
+<div align="center">
+<strong>SPORTS DIRECT MOBILE APP TESTING</strong><br>
+<sub>Manual Testing Project — Проект ручного тестирования</sub>
+</div>
